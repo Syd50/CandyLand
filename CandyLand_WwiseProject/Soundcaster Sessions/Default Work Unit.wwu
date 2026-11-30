@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{81D2C6B6-17A4-47C8-B297-91A480399310}" SchemaVersion="123">
 	<SoundcasterSessions>
-		<WorkUnit Name="Default Work Unit" ID="{81D2C6B6-17A4-47C8-B297-91A480399310}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{81D2C6B6-17A4-47C8-B297-91A480399310}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{E319E749-8232-45FA-82A2-9D5C224DB44B}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="MainGameNeutral" ID="{9DD6553D-7183-4D3D-B29C-114E149D726E}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="MainGameSpotted" ID="{43CE1C9E-8BAA-406A-89B9-683DA0BDE183}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Menu" ID="{D15D3618-6197-4AAA-9A73-086FDA4A65CD}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="MainGame" ID="{486AED2C-441A-4F39-BC75-9C243AE61790}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundcasterSessions>
 </WwiseDocument>

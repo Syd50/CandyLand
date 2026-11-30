@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}" SchemaVersion="123">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="InGame" ID="{0BDC8098-50A9-467F-9B30-D1B7296A275F}">
+					<ChildrenList>
+						<State Name="None" ID="{49B255A2-C43E-4E52-B4CA-17B2B257B0D7}"/>
+						<State Name="Neutral" ID="{B09E108E-5CF9-4AA8-94C9-9562E0E63D32}"/>
+						<State Name="Spotted" ID="{88B05B5A-BE48-4DA0-8EBF-483197A98C85}"/>
+						<State Name="Caught" ID="{F8291667-40FE-45DB-A3E7-2837199B1DFB}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</States>
 </WwiseDocument>
