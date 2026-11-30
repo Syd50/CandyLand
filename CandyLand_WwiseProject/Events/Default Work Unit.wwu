@@ -52,6 +52,37 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="MainGameCaught" ID="{6EB501CF-F8BB-497A-B815-0CA7AC80C88F}">
+					<ChildrenList>
+						<Action Name="" ID="{7AE68E15-E260-40C9-ABED-B9B5F0856192}" ShortID="316243547">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Caught" ID="{FE98E702-4831-4869-A5B4-AF16712F1C8A}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{74F929BA-1BB3-4063-82DF-F2C542A69476}" ShortID="625405100">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="InGameMusic" ID="{300A8C3C-A79A-4660-B52C-E630C8D4A141}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{ECAE5FA3-3832-4D69-9482-FE0A9F42880C}" ShortID="131954800">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Cutscene" ID="{C341B761-B2A3-41D1-A3AE-A0CF6A649636}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

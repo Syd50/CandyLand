@@ -8,6 +8,7 @@
 						<State Name="None" ID="{FEA45458-43E4-455C-A06A-CE5289FA8CE7}"/>
 						<State Name="Neutral" ID="{D884ED76-D31E-43F6-88DC-9CA0B4259928}"/>
 						<State Name="Spotted" ID="{65874624-7D72-4942-9C28-16BFEC28641D}"/>
+						<State Name="Caught" ID="{FE98E702-4831-4869-A5B4-AF16712F1C8A}"/>
 					</ChildrenList>
 				</StateGroup>
 			</ChildrenList>
