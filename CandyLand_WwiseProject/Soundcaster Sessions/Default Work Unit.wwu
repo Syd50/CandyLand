@@ -6,20 +6,35 @@
 				<SoundcasterSession Name="New Soundcaster Session" ID="{E319E749-8232-45FA-82A2-9D5C224DB44B}">
 					<ModuleList>
 						<Module>
-							<ObjectRef Name="MainGameNeutral" ID="{9DD6553D-7183-4D3D-B29C-114E149D726E}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<ObjectRef Name="MainGame" ID="{BFF17158-077D-4EFF-9D2C-1EE6B462ECA5}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
 							<Position X="0" Y="0"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="MainGameSpotted" ID="{43CE1C9E-8BAA-406A-89B9-683DA0BDE183}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<ObjectRef Name="MainGameNeutral" ID="{F234E2D7-0CCE-49B0-90FF-7A10E509F91B}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
 							<Position X="1" Y="0"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Menu" ID="{D15D3618-6197-4AAA-9A73-086FDA4A65CD}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<ObjectRef Name="MainGameSpotted" ID="{E285706B-4899-4F56-AD5E-C8B4CD19C064}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
 							<Position X="2" Y="0"/>
 						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true"/>
+					<CurrentStateList ShowAll="true"/>
+					<CurrentSwitchList ShowAll="true"/>
+				</SoundcasterSession>
+				<SoundcasterSession Name="New Soundcaster Session_01" ID="{5F88ECA5-D9AF-42D7-84A0-B26006E3827F}">
+					<ModuleList>
 						<Module>
-							<ObjectRef Name="MainGame" ID="{486AED2C-441A-4F39-BC75-9C243AE61790}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
-							<Position X="3" Y="0"/>
+							<ObjectRef Name="MainGame" ID="{BFF17158-077D-4EFF-9D2C-1EE6B462ECA5}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="MainGameNeutral" ID="{F234E2D7-0CCE-49B0-90FF-7A10E509F91B}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="MainGameSpotted" ID="{E285706B-4899-4F56-AD5E-C8B4CD19C064}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="2" Y="0"/>
 						</Module>
 					</ModuleList>
 					<RTPCValueList ShowAll="true"/>

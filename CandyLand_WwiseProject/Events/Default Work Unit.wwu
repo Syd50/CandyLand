@@ -3,61 +3,50 @@
 	<Events>
 		<WorkUnit Name="Default Work Unit" ID="{45861624-E44A-4A07-9682-20B4B48F8B88}" PersistMode="Standalone">
 			<ChildrenList>
-				<Event Name="MainGameNeutral" ID="{9DD6553D-7183-4D3D-B29C-114E149D726E}">
+				<Event Name="MainGame" ID="{BFF17158-077D-4EFF-9D2C-1EE6B462ECA5}">
 					<ChildrenList>
-						<Action Name="" ID="{0DC00D93-C447-4D9A-892B-93AF2B664BA6}" ShortID="889424352">
+						<Action Name="" ID="{7958C5C8-AC21-4631-ACF6-CA79D5CA7E57}" ShortID="703949187">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="22"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Neutral" ID="{B09E108E-5CF9-4AA8-94C9-9562E0E63D32}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+									<ObjectRef Name="Neutral" ID="{D884ED76-D31E-43F6-88DC-9CA0B4259928}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{A70EB2B3-1E25-4B2A-82F2-19B8FE54DC85}" ShortID="195099632">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="InGameMusic" ID="{300A8C3C-A79A-4660-B52C-E630C8D4A141}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Menu" ID="{D15D3618-6197-4AAA-9A73-086FDA4A65CD}"/>
-				<Event Name="MainGameSpotted" ID="{43CE1C9E-8BAA-406A-89B9-683DA0BDE183}">
+				<Event Name="MainGameNeutral" ID="{F234E2D7-0CCE-49B0-90FF-7A10E509F91B}">
 					<ChildrenList>
-						<Action Name="" ID="{C5B69E37-B594-4876-BAF8-3B85AA8A789A}" ShortID="930947246">
+						<Action Name="" ID="{6451256A-F5D4-4491-A156-57DA5CA75EEA}" ShortID="186048418">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="22"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Spotted" ID="{88B05B5A-BE48-4DA0-8EBF-483197A98C85}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+									<ObjectRef Name="Neutral" ID="{D884ED76-D31E-43F6-88DC-9CA0B4259928}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="MainGame" ID="{486AED2C-441A-4F39-BC75-9C243AE61790}">
+				<Event Name="MainGameSpotted" ID="{E285706B-4899-4F56-AD5E-C8B4CD19C064}">
 					<ChildrenList>
-						<Action Name="" ID="{96C94B9B-D555-41B2-AF63-6E4FF41B4BF3}" ShortID="914207393">
-							<PropertyList>
-								<Property Name="ActionType" Type="int16" Value="2"/>
-							</PropertyList>
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="MMenuMusic" ID="{BAB24EAF-18A4-4597-9D0D-4F272B2B80B9}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{DA2202B6-8079-4739-838F-484ED073AA47}" ShortID="880862255">
+						<Action Name="" ID="{7B270713-1DDE-44FB-A6A2-65C84BB1CE5C}" ShortID="83476366">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="22"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Neutral" ID="{B09E108E-5CF9-4AA8-94C9-9562E0E63D32}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
-								</Reference>
-							</ReferenceList>
-						</Action>
-						<Action Name="" ID="{794EDF56-5DD4-4A04-9E8D-561ADC73DE77}" ShortID="143575106">
-							<ReferenceList>
-								<Reference Name="Target">
-									<ObjectRef Name="GameMsc" ID="{65DA4D60-4486-415B-BF27-6B360F7FB449}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+									<ObjectRef Name="Spotted" ID="{65874624-7D72-4942-9C28-16BFEC28641D}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
