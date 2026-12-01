@@ -4,6 +4,13 @@
 		<WorkUnit Name="Default Work Unit" ID="{88277AA0-702D-42BE-8955-C4189F8E2992}" PersistMode="Standalone">
 			<ChildrenList>
 				<MusicSwitchContainer Name="InGameMusic" ID="{300A8C3C-A79A-4660-B52C-E630C8D4A141}" ShortID="356094819">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
