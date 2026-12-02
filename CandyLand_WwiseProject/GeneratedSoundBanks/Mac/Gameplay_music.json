@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{34E1499F-DBAD-4BD4-B547-CCA762DEEC82}",
     "Language": "SFX",
-    "Hash": "{27999087-A1E7-9795-2D66-3F2B84BD7C98}",
+    "Hash": "{25E81D35-395A-4F4C-12CC-93CFC7B869F3}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Gameplay_music",
     "ShortName": "Gameplay_music",
     "Path": "Gameplay_music.bnk",
@@ -226,6 +226,6 @@
     ]
    }
   ],
-  "FileHash": "{DC49AD75-AA5E-D9FA-80C5-70978AB1B00F}"
+  "FileHash": "{42541CF2-AD5F-E347-9B8C-D85DFB256196}"
  }
 }
