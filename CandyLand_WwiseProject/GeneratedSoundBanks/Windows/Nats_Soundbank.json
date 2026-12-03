@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C38242CF-2B86-4BE5-8688-3F4290291A2B}",
     "Language": "SFX",
-    "Hash": "{81F8DD3E-3941-DC06-24CF-6919661B3CE3}",
+    "Hash": "{B7A3E5C9-27CC-E318-D697-8AF577851692}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Nats_Soundbank",
     "ShortName": "Nats_Soundbank",
     "Path": "Nats_Soundbank.bnk",
@@ -46,6 +46,14 @@
       "Location": "Memory",
       "ShortName": "pickup_gun.wav",
       "CachePath": "70/{70838521-99EE-448E-1E1A-0A064388EBA7}.wem"
+     },
+     {
+      "Id": "983664643",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MenuTrack_V3.wav",
+      "CachePath": "60/{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem"
      },
      {
       "Id": "1039475264",
@@ -112,6 +120,20 @@
       ]
      },
      {
+      "Id": "2607556080",
+      "Name": "Menu",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Menu",
+      "GUID": "{77BF44EF-3EBB-4E03-9B2A-9AAF7AC5515F}",
+      "DurationType": "OneShot",
+      "DurationMin": "96",
+      "DurationMax": "96",
+      "MediaRefs": [
+       {
+        "Id": "983664643"
+       }
+      ]
+     },
+     {
       "Id": "1612733969",
       "Name": "ToyThrow",
       "ObjectPath": "\\Events\\Nats_Test_Events\\ToyThrow",
@@ -128,6 +150,6 @@
     ]
    }
   ],
-  "FileHash": "{C1F9377F-8BFC-0299-1901-97AE149434F3}"
+  "FileHash": "{8CD6D94A-9458-355A-8039-3A3DBDCEA134}"
  }
 }
