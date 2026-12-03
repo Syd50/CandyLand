@@ -645,6 +645,11 @@
 								<MusicSegment Name="MenuTrack_V3" ID="{3FAFAD64-A876-4A00-88A0-849C910751A2}" ShortID="238339506">
 									<PropertyList>
 										<Property Name="EndPosition" Type="Real64" Value="97959.1836734693"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>6</Value>
+											</ValueList>
+										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
