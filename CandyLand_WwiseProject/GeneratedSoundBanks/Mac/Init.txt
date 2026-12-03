@@ -1,3 +1,12 @@
+State Group	ID	Name			Wwise Object Path	Notes
+	3656907969	InGameState			\Default Work Unit\InGameState	
+
+State	ID	Name	State Group			Notes
+	670611050	Neutral	InGameState			
+	748895195	None	InGameState			
+	816373421	Caught	InGameState			
+	3214304800	Spotted	InGameState			
+
 Audio Bus	ID	Name			Wwise Object Path	Notes
 	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
 
