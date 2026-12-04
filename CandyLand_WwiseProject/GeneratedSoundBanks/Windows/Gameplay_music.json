@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{34E1499F-DBAD-4BD4-B547-CCA762DEEC82}",
     "Language": "SFX",
-    "Hash": "{3008C743-6B01-BA34-9F78-0561455E4E3A}",
+    "Hash": "{2984E1FC-ACAE-339F-E454-1C8AB8414D77}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Gameplay_music",
     "ShortName": "Gameplay_music",
     "Path": "Gameplay_music.bnk",
@@ -216,6 +216,12 @@
         "GUID": "{FE98E702-4831-4869-A5B4-AF16712F1C8A}"
        },
        {
+        "Id": "2607556080",
+        "Name": "Menu",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
+        "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+       },
+       {
         "Id": "3214304800",
         "Name": "Spotted",
         "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Spotted",
@@ -226,6 +232,6 @@
     ]
    }
   ],
-  "FileHash": "{1A1819AE-299A-DC52-A723-6CC80F70034D}"
+  "FileHash": "{B69EB375-0933-A571-BA8B-A2F1A7E0EB40}"
  }
 }

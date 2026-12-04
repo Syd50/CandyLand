@@ -76,6 +76,12 @@
         "GUID": "{FE98E702-4831-4869-A5B4-AF16712F1C8A}"
        },
        {
+        "Id": "2607556080",
+        "Name": "Menu",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
+        "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+       },
+       {
         "Id": "3214304800",
         "Name": "Spotted",
         "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Spotted",
@@ -86,6 +92,6 @@
     ]
    }
   ],
-  "FileHash": "{9AB8876F-7EC2-F2A1-B6C3-BE8C81FC260B}"
+  "FileHash": "{389BBB41-20DA-B41C-3A1C-07854DCE12AE}"
  }
 }
