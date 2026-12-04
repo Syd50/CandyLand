@@ -697,8 +697,8 @@
 																				<MusicClip Name="MenuTrack_V3" ID="{E0F526FA-281E-4A79-A5DA-A44918F5C013}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="96000"/>
-																						<Property Name="FadeInMode" Type="int16" Value="0"/>
-																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="3237.21479171152"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2967.44689240222"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="MenuTrack_V3" ID="{33B662CB-47B2-411B-BCC2-DC5CF6E7277B}"/>
 																				</MusicClip>
@@ -740,6 +740,33 @@
 							</ChildrenList>
 						</MusicPlaylistContainer>
 					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Arguments">
+							<Reference>
+								<ObjectRef Name="InGameState" ID="{B7A86572-EA58-45A1-8113-4989AF9021FC}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="Entries">
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{8263EC79-D93B-4D1E-A564-A8CC53E61905}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="MenuMusic" ID="{4D17EE55-AD27-43DC-8483-EB0E4C2ECB82}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Menu" ID="{A97BE93D-DAD7-4212-B662-19BB997CAE28}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</MusicSwitchContainer>
 			</ChildrenList>
 		</WorkUnit>

@@ -17,6 +17,10 @@
 							<ObjectRef Name="MainGameSpotted" ID="{E285706B-4899-4F56-AD5E-C8B4CD19C064}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
 							<Position X="2" Y="0"/>
 						</Module>
+						<Module>
+							<ObjectRef Name="MainMenu" ID="{E178C4DE-CDB2-4A88-B568-7D811C26A6E0}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="3" Y="0"/>
+						</Module>
 					</ModuleList>
 					<RTPCValueList ShowAll="true"/>
 					<CurrentStateList ShowAll="true"/>

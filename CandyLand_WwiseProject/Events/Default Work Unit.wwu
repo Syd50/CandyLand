@@ -5,6 +5,18 @@
 			<ChildrenList>
 				<Event Name="MainGame" ID="{BFF17158-077D-4EFF-9D2C-1EE6B462ECA5}">
 					<ChildrenList>
+						<Action Name="" ID="{38F83D08-0BBF-49C2-AEA7-2323B6963E78}" ShortID="1019764629">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="1.5"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MenuMusic" ID="{D5238FB7-FC8A-4504-B8B7-C5650A7E83FE}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
 						<Action Name="" ID="{7958C5C8-AC21-4631-ACF6-CA79D5CA7E57}" ShortID="703949187">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="22"/>
@@ -78,6 +90,37 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Cutscene" ID="{C341B761-B2A3-41D1-A3AE-A0CF6A649636}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="MainMenu" ID="{E178C4DE-CDB2-4A88-B568-7D811C26A6E0}">
+					<ChildrenList>
+						<Action Name="" ID="{A90450DE-C95A-4059-8CD6-42746DAB592A}" ShortID="2176698">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="InGameMusic" ID="{300A8C3C-A79A-4660-B52C-E630C8D4A141}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{A03A728B-D16F-4A73-8C7E-C7701AD7D0D5}" ShortID="495091477">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Menu" ID="{A97BE93D-DAD7-4212-B662-19BB997CAE28}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{51ED5744-7DD1-471D-991B-03F0C56E0569}" ShortID="125339156">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MenuMusic" ID="{D5238FB7-FC8A-4504-B8B7-C5650A7E83FE}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
