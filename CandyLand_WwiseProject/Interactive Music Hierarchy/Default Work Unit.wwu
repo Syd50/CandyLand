@@ -570,6 +570,161 @@
 							</Custom>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<MusicPlaylistContainer Name="Dancing" ID="{5D8F5CDF-A9D7-42D0-B701-3E6CF8DEF760}" ShortID="430290402">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{3B667611-D258-4092-83BF-98DBDF273587}" ShortID="353957500"/>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{B76AE235-CEB0-442C-B3F9-8312F8E85AD8}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{2A383985-0B0A-4CC8-AA51-8543A094225E}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="Victory" ID="{845B4A91-E74B-43FB-B7FF-DF11004CC652}" ShortID="1026539340">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{C2A2DB48-0BCD-40BD-B480-26624ADEDACC}" ShortID="854562808"/>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{999251D7-EB5E-4B85-8154-F9D722D2F44F}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{0CED2A43-FED7-4F90-8F9C-80EF562D163F}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="Killed" ID="{451DC5DF-0151-4CD0-8407-ECBCBE652724}" ShortID="67113825">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{BCE624BC-6D08-4A85-9F3C-0AD9318B5CFB}" ShortID="403886305"/>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{A75AD3D0-7F20-411A-8C06-FDEFD5D1D8F6}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{051D9FA3-2EEA-4815-834A-77D4A458735D}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+						</MusicPlaylistContainer>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Arguments">
+							<Reference>
+								<ObjectRef Name="InGameState" ID="{B7A86572-EA58-45A1-8113-4989AF9021FC}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="Entries">
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{8A40FD77-A2B3-4F07-8691-0F7E457B29EF}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="Victory" ID="{845B4A91-E74B-43FB-B7FF-DF11004CC652}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="CutsceneVictory" ID="{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{F446CAB9-D822-42CA-92D3-404BA44376C0}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="Killed" ID="{451DC5DF-0151-4CD0-8407-ECBCBE652724}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="CutsceneKilled" ID="{035A9711-7B98-43F2-8CA0-9A59F51A746E}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{D2D7402E-59B3-45D4-8194-00FDFE8B47E9}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="Dancing" ID="{5D8F5CDF-A9D7-42D0-B701-3E6CF8DEF760}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="CutsceneDancing" ID="{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
 				</MusicSwitchContainer>
 				<MusicSwitchContainer Name="MenuMusic" ID="{D5238FB7-FC8A-4504-B8B7-C5650A7E83FE}" ShortID="127091845">
 					<ReferenceList>
@@ -759,6 +914,191 @@
 											<ObjectList Name="EntryPath">
 												<Reference>
 													<ObjectRef Name="Menu" ID="{A97BE93D-DAD7-4212-B662-19BB997CAE28}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</MusicSwitchContainer>
+				<MusicSwitchContainer Name="Intro" ID="{ACE32E42-7FFE-4929-A1F0-CAADE5D44A5C}" ShortID="187975366">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<MusicTransition Name="Root" ID="{32BC4858-F915-4A68-8158-793016E5E1B8}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicTransition Name="Transition" ID="{4D42B54B-BB6B-4899-926C-520567EDFE84}">
+											<TransitionInfo/>
+										</MusicTransition>
+									</ChildrenList>
+									<TransitionInfo/>
+								</MusicTransition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicPlaylistContainer Name="IntroMusic" ID="{1FD2F384-A401-40D4-A225-425A878FB473}" ShortID="672397146">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{F8965705-6008-4841-BBA9-AAA39A8A08EA}" ShortID="256627723">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{D5B2A6BD-A5CC-4B71-B982-CA616AB8437F}" ShortID="90394292">
+													<PropertyList>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="Guts Intro v01" ID="{B1E3798B-8C7C-4CC4-8B36-4298D85EF95D}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{8F2B9293-0F34-4AD0-87E0-CD80E67BA3B4}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{D94993C1-D42D-4F54-85C2-0705C6B2229B}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="Guts Intro v01" ID="{B1E3798B-8C7C-4CC4-8B36-4298D85EF95D}" ShortID="44568050">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="88000"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="Guts Intro v01" ID="{6B895068-2850-438A-86A8-E40449F6E7ED}" ShortID="457284374">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{6F315E02-6130-4EF2-AC2D-9A6460E2A49A}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Guts Intro v01" ID="{E169F578-7F37-4C21-969D-7DE5BA94503A}">
+													<Language>SFX</Language>
+													<AudioFile>Guts Intro v01.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="469994275"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{59486ABE-CB60-421F-9328-53B2C5BBC701}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="Guts Intro v01" ID="{CEEC258B-C773-4894-B124-C4C49B3E483A}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="88000"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="Guts Intro v01" ID="{E169F578-7F37-4C21-969D-7DE5BA94503A}"/>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{DBBE0719-292D-4951-895D-C62FC7A9CD90}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{2400C3BA-2D72-4CEE-8B51-F34A8B6878A7}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="88000"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Arguments">
+							<Reference>
+								<ObjectRef Name="InGameState" ID="{B7A86572-EA58-45A1-8113-4989AF9021FC}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="Entries">
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{58F297B8-9DCD-4A80-AF6D-49FBD64D5239}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="IntroMusic" ID="{1FD2F384-A401-40D4-A225-425A878FB473}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Intro" ID="{B34A514D-87F5-481F-9908-3F72CA63B416}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
 												</Reference>
 											</ObjectList>
 										</ObjectLists>
