@@ -10,6 +10,10 @@
 							<Position X="0" Y="0"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="Intro" ID="{2F8A447D-A144-43EA-BAF6-B30688B2271F}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="MainGameNeutral" ID="{F234E2D7-0CCE-49B0-90FF-7A10E509F91B}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}"/>
 							<Position X="1" Y="0"/>
 						</Module>

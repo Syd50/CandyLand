@@ -13,6 +13,7 @@
 						<State Name="CutsceneDancing" ID="{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}"/>
 						<State Name="CutsceneVictory" ID="{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}"/>
 						<State Name="CutsceneKilled" ID="{035A9711-7B98-43F2-8CA0-9A59F51A746E}"/>
+						<State Name="Intro" ID="{B34A514D-87F5-481F-9908-3F72CA63B416}"/>
 					</ChildrenList>
 				</StateGroup>
 			</ChildrenList>

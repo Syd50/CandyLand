@@ -17,6 +17,16 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
+						<Action Name="" ID="{F608AFFA-0ABF-41F0-8A12-B005BCAC3AD9}" ShortID="732762876">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Intro" ID="{ACE32E42-7FFE-4929-A1F0-CAADE5D44A5C}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
 						<Action Name="" ID="{7958C5C8-AC21-4631-ACF6-CA79D5CA7E57}" ShortID="703949187">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="22"/>
@@ -214,6 +224,37 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="Victory" ID="{845B4A91-E74B-43FB-B7FF-DF11004CC652}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Intro" ID="{2F8A447D-A144-43EA-BAF6-B30688B2271F}">
+					<ChildrenList>
+						<Action Name="" ID="{324BE2C8-6F8B-48DE-A9C5-F36DF922F511}" ShortID="778145145">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MenuMusic" ID="{D5238FB7-FC8A-4504-B8B7-C5650A7E83FE}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{8DE9B9D0-B058-4890-9B44-DC4AB4777FCF}" ShortID="139379160">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Intro" ID="{B34A514D-87F5-481F-9908-3F72CA63B416}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{143890D0-E1B7-409A-BF21-2B551DF3A310}" ShortID="613244636">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Intro" ID="{ACE32E42-7FFE-4929-A1F0-CAADE5D44A5C}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
