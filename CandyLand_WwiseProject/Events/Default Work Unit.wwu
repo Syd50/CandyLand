@@ -17,6 +17,16 @@
 								</Reference>
 							</ReferenceList>
 						</Action>
+						<Action Name="" ID="{F608AFFA-0ABF-41F0-8A12-B005BCAC3AD9}" ShortID="732762876">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Intro" ID="{ACE32E42-7FFE-4929-A1F0-CAADE5D44A5C}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
 						<Action Name="" ID="{7958C5C8-AC21-4631-ACF6-CA79D5CA7E57}" ShortID="703949187">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="22"/>
@@ -121,6 +131,130 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="MenuMusic" ID="{D5238FB7-FC8A-4504-B8B7-C5650A7E83FE}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="CutsceneDancing" ID="{5347D6D7-E6EA-49AC-BAF2-33F3B67D4491}">
+					<ChildrenList>
+						<Action Name="" ID="{6D914183-52FA-44E3-B112-44D9653D51F5}" ShortID="68211430">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="CutsceneDancing" ID="{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{20EB41BF-D64D-4627-A928-DD4D5E805C38}" ShortID="1062531579">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="InGameMusic" ID="{300A8C3C-A79A-4660-B52C-E630C8D4A141}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{242D44A2-B107-4F89-A6FD-C6A59B4587FD}" ShortID="253243987">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Dancing" ID="{5D8F5CDF-A9D7-42D0-B701-3E6CF8DEF760}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="CutsceneKilled" ID="{293E3F7E-F677-4680-A0F2-E6C758C64945}">
+					<ChildrenList>
+						<Action Name="" ID="{A252EE08-480C-4FA6-9719-2E27F89F3B54}" ShortID="452277569">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="CutsceneKilled" ID="{035A9711-7B98-43F2-8CA0-9A59F51A746E}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{FE91EFD5-CC58-4ACC-97B3-0D4C38E52AD9}" ShortID="932126378">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="InGameMusic" ID="{300A8C3C-A79A-4660-B52C-E630C8D4A141}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{17874EE8-D564-496A-AADD-3496B1769E0A}" ShortID="979860802">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Killed" ID="{451DC5DF-0151-4CD0-8407-ECBCBE652724}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="CutsceneVictory" ID="{847D3342-E61A-455C-BD2E-9D7143AD5FE1}">
+					<ChildrenList>
+						<Action Name="" ID="{080B58EC-F177-4B47-94E6-B6282C3058DA}" ShortID="252463932">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="CutsceneVictory" ID="{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{0049F1F5-CDC5-4629-A711-86F56F4BD742}" ShortID="568624736">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="InGameMusic" ID="{300A8C3C-A79A-4660-B52C-E630C8D4A141}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{CF551CD0-F308-4C2E-AAAA-D327D0675617}" ShortID="874166839">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Victory" ID="{845B4A91-E74B-43FB-B7FF-DF11004CC652}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Intro" ID="{2F8A447D-A144-43EA-BAF6-B30688B2271F}">
+					<ChildrenList>
+						<Action Name="" ID="{324BE2C8-6F8B-48DE-A9C5-F36DF922F511}" ShortID="778145145">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="MenuMusic" ID="{D5238FB7-FC8A-4504-B8B7-C5650A7E83FE}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{8DE9B9D0-B058-4890-9B44-DC4AB4777FCF}" ShortID="139379160">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Intro" ID="{B34A514D-87F5-481F-9908-3F72CA63B416}" WorkUnitID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{143890D0-E1B7-409A-BF21-2B551DF3A310}" ShortID="613244636">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Intro" ID="{ACE32E42-7FFE-4929-A1F0-CAADE5D44A5C}" WorkUnitID="{88277AA0-702D-42BE-8955-C4189F8E2992}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
