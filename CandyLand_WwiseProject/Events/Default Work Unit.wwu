@@ -151,6 +151,8 @@
 						<Action Name="" ID="{20EB41BF-D64D-4627-A928-DD4D5E805C38}" ShortID="1062531579">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+								<Property Name="FadeTime" Type="Real64" Value="2"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
@@ -182,6 +184,8 @@
 						<Action Name="" ID="{FE91EFD5-CC58-4ACC-97B3-0D4C38E52AD9}" ShortID="932126378">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+								<Property Name="FadeTime" Type="Real64" Value="2"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
@@ -213,6 +217,8 @@
 						<Action Name="" ID="{0049F1F5-CDC5-4629-A711-86F56F4BD742}" ShortID="568624736">
 							<PropertyList>
 								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+								<Property Name="FadeTime" Type="Real64" Value="2"/>
 							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Target">
