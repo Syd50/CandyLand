@@ -231,6 +231,11 @@
 				<Sound Name="Atmos" ID="{C6CD9140-428B-4905-8A60-B1BB3CD4A8B6}" ShortID="322959217">
 					<PropertyList>
 						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>5</Value>
+							</ValueList>
+						</Property>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
