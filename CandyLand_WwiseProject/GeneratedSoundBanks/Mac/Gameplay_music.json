@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{34E1499F-DBAD-4BD4-B547-CCA762DEEC82}",
     "Language": "SFX",
-    "Hash": "{2984E1FC-ACAE-339F-E454-1C8AB8414D77}",
+    "Hash": "{4CB26DE2-C878-D6E5-73B1-D5A7CA34C472}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Gameplay_music",
     "ShortName": "Gameplay_music",
     "Path": "Gameplay_music.bnk",
@@ -133,6 +133,7 @@
         "Id": "67428917"
        }
       ],
+      "SwitchContainers": [],
       "ActionSetState": [
        {
         "GroupId": "3656907969",
@@ -198,6 +199,12 @@
       "GUID": "{B7A86572-EA58-45A1-8113-4989AF9021FC}",
       "States": [
        {
+        "Id": "45212147",
+        "Name": "CutsceneDancing",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneDancing",
+        "GUID": "{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}"
+       },
+       {
         "Id": "670611050",
         "Name": "Neutral",
         "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Neutral",
@@ -216,6 +223,24 @@
         "GUID": "{FE98E702-4831-4869-A5B4-AF16712F1C8A}"
        },
        {
+        "Id": "904410173",
+        "Name": "CutsceneVictory",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneVictory",
+        "GUID": "{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}"
+       },
+       {
+        "Id": "1125500713",
+        "Name": "Intro",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Intro",
+        "GUID": "{B34A514D-87F5-481F-9908-3F72CA63B416}"
+       },
+       {
+        "Id": "1223416582",
+        "Name": "CutsceneKilled",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneKilled",
+        "GUID": "{035A9711-7B98-43F2-8CA0-9A59F51A746E}"
+       },
+       {
         "Id": "2607556080",
         "Name": "Menu",
         "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
@@ -232,6 +257,6 @@
     ]
    }
   ],
-  "FileHash": "{468D982C-DFFD-614A-F983-065E1D5438F7}"
+  "FileHash": "{936F5853-0AFB-3E19-EF35-AFBD73F5BEA3}"
  }
 }
