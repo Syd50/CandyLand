@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{626527F8-D80E-453C-93CB-9949C8EF2021}" SchemaVersion="123" RootDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" ParentDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}">
+	<AudioObjects>
+		<WorkUnit Name="Dialogue" ID="{626527F8-D80E-453C-93CB-9949C8EF2021}" OwnerID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" PersistMode="Nested">
+			<ChildrenList>
+				<WorkUnit Name="Boy_DX" ID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}" PersistMode="Reference"/>
+				<WorkUnit Name="Enemy" ID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}" PersistMode="Reference"/>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

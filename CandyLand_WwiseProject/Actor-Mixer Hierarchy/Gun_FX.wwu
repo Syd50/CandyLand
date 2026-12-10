@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{195AF2D6-58E0-4232-9123-F98472C688B7}" SchemaVersion="123" RootDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" ParentDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}">
+	<AudioObjects>
+		<WorkUnit Name="Gun_FX" ID="{195AF2D6-58E0-4232-9123-F98472C688B7}" OwnerID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" PersistMode="Nested">
+			<ChildrenList>
+				<Sound Name="gun_pickup" ID="{E5DA41D8-D164-49DE-B0FB-2F447228EE0D}" ShortID="714642815">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="gun_pickup" ID="{1124EC46-6A3E-429E-B0E9-816606F63B0B}">
+							<Language>SFX</Language>
+							<AudioFile>gun_pickup.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="880798926"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="gun_pickup" ID="{1124EC46-6A3E-429E-B0E9-816606F63B0B}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="pickup_ammo" ID="{25E66708-DD3F-45E8-9240-4E07E89F567E}" ShortID="1032989602">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="pickup_ammo" ID="{DB39B3AF-6CA2-487E-A41B-E69445CDD5D6}">
+							<Language>SFX</Language>
+							<AudioFile>pickup_ammo.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1044498631"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="pickup_ammo" ID="{DB39B3AF-6CA2-487E-A41B-E69445CDD5D6}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

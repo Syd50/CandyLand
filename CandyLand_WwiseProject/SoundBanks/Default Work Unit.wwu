@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{CF604ED1-C7DF-4A51-898F-76483E5E9368}" SchemaVersion="123">
 	<SoundBanks>
-		<WorkUnit Name="Default Work Unit" ID="{CF604ED1-C7DF-4A51-898F-76483E5E9368}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{CF604ED1-C7DF-4A51-898F-76483E5E9368}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Nats_Soundbank" ID="{C38242CF-2B86-4BE5-8688-3F4290291A2B}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Gun_pick_up" ID="{F7CC3D08-F09C-45D1-BF2F-CA9BE841944A}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="ToyThrow" ID="{BE92A82A-183C-4917-A342-E221794FDD89}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Footsteps_boy" ID="{541A2DF2-D502-499E-8121-0A8094AFA5A9}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Menu" ID="{77BF44EF-3EBB-4E03-9B2A-9AAF7AC5515F}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Bump" ID="{BD0BFF80-C82F-4FA4-9C19-E29AB0A557E0}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Atmos" ID="{75D95B2D-AE43-4FD3-ACCC-76B091512DBA}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+				<SoundBank Name="Gameplay_music" ID="{34E1499F-DBAD-4BD4-B547-CCA762DEEC82}">
+					<ObjectInclusionList>
+						<ObjectRef Name="MainGameCaught" ID="{6EB501CF-F8BB-497A-B815-0CA7AC80C88F}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="MainGameNeutral" ID="{F234E2D7-0CCE-49B0-90FF-7A10E509F91B}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="MainGame" ID="{BFF17158-077D-4EFF-9D2C-1EE6B462ECA5}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="MainGameSpotted" ID="{E285706B-4899-4F56-AD5E-C8B4CD19C064}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
 	</SoundBanks>
 </WwiseDocument>

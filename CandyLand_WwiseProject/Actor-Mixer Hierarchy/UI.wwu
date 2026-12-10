@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B2459EB3-F158-418D-B9DD-C42E2B7BD13B}" SchemaVersion="123" RootDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" ParentDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}">
+	<AudioObjects>
+		<WorkUnit Name="UI" ID="{B2459EB3-F158-418D-B9DD-C42E2B7BD13B}" OwnerID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" PersistMode="Nested">
+			<ChildrenList>
+				<Sound Name="UI" ID="{4769FB14-F2C2-4877-B57C-9F9B597F2200}" ShortID="223189901">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="UI" ID="{DCB64AB4-DD7A-4FB4-8175-104A493261DE}">
+							<PropertyList>
+								<Property Name="LoopBegin" Type="Real64" Value="0"/>
+								<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+							</PropertyList>
+							<Language>SFX</Language>
+							<AudioFile>UI.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="960457111"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="UI" ID="{DCB64AB4-DD7A-4FB4-8175-104A493261DE}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

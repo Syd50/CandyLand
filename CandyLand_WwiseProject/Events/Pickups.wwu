@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6956295F-1A3A-45A6-B128-9B314CE5938D}" SchemaVersion="123" RootDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" ParentDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}">
+	<Events>
+		<WorkUnit Name="Pickups" ID="{6956295F-1A3A-45A6-B128-9B314CE5938D}" OwnerID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" PersistMode="Nested">
+			<ChildrenList>
+				<Event Name="Pickup_Gun" ID="{FACCA06B-CF67-4B3C-92A4-A936F3C93870}">
+					<ChildrenList>
+						<Action Name="" ID="{690B3009-1732-499F-A49F-174ACBF438C4}" ShortID="570571188">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="gun_pickup" ID="{E5DA41D8-D164-49DE-B0FB-2F447228EE0D}" WorkUnitID="{195AF2D6-58E0-4232-9123-F98472C688B7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Pickup_Ammo" ID="{6BB2830E-2D63-4305-B5DB-21F3E92A3402}">
+					<ChildrenList>
+						<Action Name="" ID="{46F72780-C567-449F-B4C0-F50A1DF67915}" ShortID="842627333">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pickup_ammo" ID="{25E66708-DD3F-45E8-9240-4E07E89F567E}" WorkUnitID="{195AF2D6-58E0-4232-9123-F98472C688B7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

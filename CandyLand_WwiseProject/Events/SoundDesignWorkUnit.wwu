@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" SchemaVersion="123">
+	<Events>
+		<WorkUnit Name="SoundDesignWorkUnit" ID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" PersistMode="Standalone">
+			<ChildrenList>
+				<WorkUnit Name="Footsteps" ID="{C5D68A30-DF10-4371-85EE-3CC8B1D5C99B}" PersistMode="Reference"/>
+				<WorkUnit Name="Dialogue" ID="{194FCB59-1E00-41C4-82EE-DBA16D7FD420}" PersistMode="Reference"/>
+				<WorkUnit Name="Pickups" ID="{6956295F-1A3A-45A6-B128-9B314CE5938D}" PersistMode="Reference"/>
+				<WorkUnit Name="Attacks" ID="{683958C3-EBC9-4D72-878A-EF23F550EA4C}" PersistMode="Reference"/>
+				<WorkUnit Name="Miscellaneous" ID="{DD0DD3E2-EECE-41B7-A505-BBD226EEB565}" PersistMode="Reference"/>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

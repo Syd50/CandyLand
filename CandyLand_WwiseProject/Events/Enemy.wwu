@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{F455396F-C6FA-4034-B1EF-8C1B3450A46A}" SchemaVersion="123" RootDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" ParentDocumentID="{C5D68A30-DF10-4371-85EE-3CC8B1D5C99B}">
+	<Events>
+		<WorkUnit Name="Enemy" ID="{F455396F-C6FA-4034-B1EF-8C1B3450A46A}" OwnerID="{C5D68A30-DF10-4371-85EE-3CC8B1D5C99B}" PersistMode="Nested">
+			<ChildrenList>
+				<Event Name="FootstepsEnemy_Walk" ID="{7B54BFC8-BE3B-4318-A42C-A1020D08F362}">
+					<ChildrenList>
+						<Action Name="" ID="{8A6AABA7-B985-4AAB-A2A1-A1F1C9B377DF}" ShortID="11004033">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps_Enemy_Walk" ID="{3BCD2DC3-CD63-4262-AFB5-C5D064A0EBFA}" WorkUnitID="{B22409CD-A39A-49F3-BD33-65F4F554251B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="FootstepsEnemy_Run" ID="{F65F6AB8-1DBF-41E9-89DD-79FBE15207C2}">
+					<ChildrenList>
+						<Action Name="" ID="{5E42687C-2441-48CC-97AE-DB299C7672B1}" ShortID="589361109">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps_Enemy_Run" ID="{75DB9AAF-F253-406A-A493-627A28020150}" WorkUnitID="{B22409CD-A39A-49F3-BD33-65F4F554251B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

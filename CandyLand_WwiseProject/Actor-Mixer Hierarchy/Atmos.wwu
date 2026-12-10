@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{394051C3-45D7-41F2-BDB4-887EEFBB8B53}" SchemaVersion="123" RootDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" ParentDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}">
+	<AudioObjects>
+		<WorkUnit Name="Atmos" ID="{394051C3-45D7-41F2-BDB4-887EEFBB8B53}" OwnerID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" PersistMode="Nested">
+			<ChildrenList>
+				<Sound Name="Atmos" ID="{C6CD9140-428B-4905-8A60-B1BB3CD4A8B6}" ShortID="322959217">
+					<PropertyList>
+						<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>5</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="atmos" ID="{242C4A8B-5759-4077-A1C9-ECBEC9E9C31E}">
+							<Language>SFX</Language>
+							<AudioFile>atmos.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1039475264"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="atmos" ID="{242C4A8B-5759-4077-A1C9-ECBEC9E9C31E}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

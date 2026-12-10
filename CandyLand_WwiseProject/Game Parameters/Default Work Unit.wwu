@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{A329D433-AC50-4A38-8BEE-6F81568A054E}" SchemaVersion="123">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{A329D433-AC50-4A38-8BEE-6F81568A054E}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{A329D433-AC50-4A38-8BEE-6F81568A054E}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="BearDistance" ID="{5546D9DE-E8E8-47E6-A4BA-E4318E5265E9}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="10"/>
+						<Property Name="Max" Type="Real64" Value="20"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>

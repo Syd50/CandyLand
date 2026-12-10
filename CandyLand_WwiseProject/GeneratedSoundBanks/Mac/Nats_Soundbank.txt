@@ -1,0 +1,30 @@
+Event	ID	Name			Wwise Object Path	Notes
+	1612733969	ToyThrow			\Nats_Test_Events\ToyThrow	
+	1796733489	Bump			\Nats_Test_Events\Bump	
+	2029205721	Footsteps_boy			\Nats_Test_Events\Footsteps_boy	
+	2290376353	Gun_pick_up			\Nats_Test_Events\Gun_pick_up	
+	2607556080	Menu			\Nats_Test_Events\Menu	
+	3034623661	Atmos			\Nats_Test_Events\Atmos	
+
+State Group	ID	Name			Wwise Object Path	Notes
+	3656907969	InGameState			\Default Work Unit\InGameState	
+
+State	ID	Name	State Group			Notes
+	45212147	CutsceneDancing	InGameState			
+	670611050	Neutral	InGameState			
+	748895195	None	InGameState			
+	816373421	Caught	InGameState			
+	904410173	CutsceneVictory	InGameState			
+	1125500713	Intro	InGameState			
+	1223416582	CutsceneKilled	InGameState			
+	2607556080	Menu	InGameState			
+	3214304800	Spotted	InGameState			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	378901704	Boy_footsteps	Z:\Volumes\WORK\Moments_of_Consequence\CandyLand-main\CandyLand_WwiseProject\.cache\FE\{FEF86515-81D8-7DD5-8454-E691DCE94BC1}.wem		\Actor-Mixer Hierarchy\Nats_test\Boy_footsteps		58496
+	712940616	Toy_throw_squeak	Z:\Volumes\WORK\Moments_of_Consequence\CandyLand-main\CandyLand_WwiseProject\.cache\ED\{EDB8B9D0-1A72-3120-5F19-2436642B6F12}.wem		\Actor-Mixer Hierarchy\Nats_test\Toy_throw_squeak		176736
+	922085900	Shelf_bumb_v1	Z:\Volumes\WORK\Moments_of_Consequence\CandyLand-main\CandyLand_WwiseProject\.cache\01\{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem		\Actor-Mixer Hierarchy\Nats_test\Shelf_bumb_v1		569104
+	982391602	Pickup_gun	Z:\Volumes\WORK\Moments_of_Consequence\CandyLand-main\CandyLand_WwiseProject\.cache\70\{70838521-99EE-448E-1E1A-0A064388EBA7}.wem		\Actor-Mixer Hierarchy\Nats_test\Pickup_gun		370468
+	983664643	MenuTrack_V3	Z:\Volumes\WORK\Moments_of_Consequence\CandyLand-main\CandyLand_WwiseProject\.cache\60\{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem		\Interactive Music Hierarchy\Default Work Unit\MenuMusic\MenuMusic\MenuTrack_V3\MenuTrack_V3		18432160
+	1039475264	Atmos	Z:\Volumes\WORK\Moments_of_Consequence\CandyLand-main\CandyLand_WwiseProject\.cache\61\{61BF4A6A-AAFE-1338-D2F2-D61CD1978058}.wem		\Actor-Mixer Hierarchy\SoundDesign\Atmos\Atmos		5744736
+

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D568520E-BA1C-467E-91FC-F6CEAD9CFBC8}" SchemaVersion="123">
+	<AudioObjects>
+		<WorkUnit Name="Score" ID="{D568520E-BA1C-467E-91FC-F6CEAD9CFBC8}" PersistMode="Standalone">
+			<ChildrenList>
+				<Sound Name="Guts Death v04" ID="{77B6A382-C36C-4AB6-B308-D6D6CC531C8A}" ShortID="1071769986">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Guts Death v04" ID="{1E70C6DF-05F6-474C-8E7D-438B4E55D2EF}">
+							<Language>SFX</Language>
+							<AudioFile>Guts Death v04.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="179051701"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Guts Death v04" ID="{1E70C6DF-05F6-474C-8E7D-438B4E55D2EF}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Guts Intro v01" ID="{AB325F6E-D1BE-46D0-8051-DC47D3CFAF3A}" ShortID="481552486">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Guts Intro v01" ID="{1A1FE9E5-11C1-4982-AF68-50E506A0E4BF}">
+							<Language>SFX</Language>
+							<AudioFile>Guts Intro v01.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="502974710"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Guts Intro v01" ID="{1A1FE9E5-11C1-4982-AF68-50E506A0E4BF}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Guts Taunting v04" ID="{48C8BD05-809E-4BCB-9669-E89A99B38557}" ShortID="255568403">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Guts Taunting v04" ID="{9BEFC1EC-4A4E-4813-94CF-1B4232F69356}">
+							<Language>SFX</Language>
+							<AudioFile>Guts Taunting v04.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="948386103"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Guts Taunting v04" ID="{9BEFC1EC-4A4E-4813-94CF-1B4232F69356}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="Guts Victory v04" ID="{F6EB4463-D9EA-41EA-9439-3B3BA2452E49}" ShortID="49017076">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="Guts Victory v04" ID="{3BF7A40C-3D1A-417E-AC7C-839B0BDF41F6}">
+							<Language>SFX</Language>
+							<AudioFile>Guts Victory v04.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="950034760"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Guts Victory v04" ID="{3BF7A40C-3D1A-417E-AC7C-839B0BDF41F6}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

@@ -1,0 +1,803 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B22409CD-A39A-49F3-BD33-65F4F554251B}" SchemaVersion="123" RootDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" ParentDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}">
+	<AudioObjects>
+		<WorkUnit Name="Enemy_Moves" ID="{B22409CD-A39A-49F3-BD33-65F4F554251B}" OwnerID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" PersistMode="Nested">
+			<ChildrenList>
+				<RandomSequenceContainer Name="Footsteps_Enemy_Run" ID="{75DB9AAF-F253-406A-A493-627A28020150}" ShortID="117424400">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Enemy_Run_1" ID="{83D94C72-DAB9-4248-A1FC-CBE10589F1F7}" ShortID="1060189996">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_1" ID="{F177B74D-E67B-4BF2-8F3F-D9186E366908}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="889516404"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_1" ID="{F177B74D-E67B-4BF2-8F3F-D9186E366908}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_2" ID="{1F55C30E-D633-4202-A196-6CD178BC3C52}" ShortID="36633837">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_2" ID="{83B35406-191D-45BB-99D7-CCFBF1C7D129}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="387704727"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_2" ID="{83B35406-191D-45BB-99D7-CCFBF1C7D129}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_3" ID="{3A651EC8-FDE0-4ACA-AB3C-ADD6EBD3AD17}" ShortID="740451175">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_3" ID="{E01D185B-4118-4D23-9A3A-BB4D6D413150}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="84745126"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_3" ID="{E01D185B-4118-4D23-9A3A-BB4D6D413150}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_4" ID="{5D1628A7-9EAA-4606-998E-1101CF78DEB8}" ShortID="1068105321">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_4" ID="{50ABB060-0413-401C-B440-9020E3C229A1}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="340774917"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_4" ID="{50ABB060-0413-401C-B440-9020E3C229A1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_5" ID="{BCE47DD9-2187-418B-9206-859F39A1D0D0}" ShortID="1014245758">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_5" ID="{12029A81-BEEA-4A1A-8D67-884F87566802}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_5.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="429571400"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_5" ID="{12029A81-BEEA-4A1A-8D67-884F87566802}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_6" ID="{CDF75ADF-AF5F-4E9E-8D0A-C86758BC3CCD}" ShortID="742002512">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_6" ID="{9F1D6D38-2AC0-48A2-9450-386C04BE5FEC}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_6.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="491749673"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_6" ID="{9F1D6D38-2AC0-48A2-9450-386C04BE5FEC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_7" ID="{295AB245-9F7D-401B-97AC-EF1C60C2ABFC}" ShortID="847116577">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_7" ID="{FFF57DB7-1F59-4116-A94A-21AAA0C5C73D}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_7.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="834961001"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_7" ID="{FFF57DB7-1F59-4116-A94A-21AAA0C5C73D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_8" ID="{3D5CF11C-E96C-4D9E-95FD-1C98ECE46B76}" ShortID="469672946">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_8" ID="{CA0AC622-5F7A-415C-AD75-A5C2970FDC95}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_8.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="287448054"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_8" ID="{CA0AC622-5F7A-415C-AD75-A5C2970FDC95}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_9" ID="{AEC0749A-ACD7-4DA9-A8EB-AA08FE6FB691}" ShortID="824845937">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_9" ID="{2DD3CE45-9806-4210-95D3-ABC3165B7674}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_9.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="169235465"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_9" ID="{2DD3CE45-9806-4210-95D3-ABC3165B7674}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_10" ID="{C29AE0D9-FF17-4D29-9C6E-6443BCA52786}" ShortID="923749943">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_10" ID="{0771C938-54E1-460B-B553-8C165BEEF507}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_10.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="990800871"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_10" ID="{0771C938-54E1-460B-B553-8C165BEEF507}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_11" ID="{35AADB26-C3BB-40AF-9BEA-E0462B2C2DFD}" ShortID="718203283">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_11" ID="{5E11FA28-B2A7-4496-8FC0-EEC1D4D6E40C}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_11.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="752849104"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_11" ID="{5E11FA28-B2A7-4496-8FC0-EEC1D4D6E40C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_12" ID="{5CFE5D8E-CEE5-409C-9A09-57A1FF5FE319}" ShortID="103564251">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_12" ID="{96D95C1D-0ED4-41A9-84D3-67C70DBFA1AE}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_12.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="696249614"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_12" ID="{96D95C1D-0ED4-41A9-84D3-67C70DBFA1AE}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_13" ID="{14EAC129-781E-4862-BEAE-1702301AEA83}" ShortID="980885475">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_13" ID="{E48D2BAB-22E2-4C07-ABEC-8417C94CB9DA}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_13.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="526809256"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_13" ID="{E48D2BAB-22E2-4C07-ABEC-8417C94CB9DA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_14" ID="{E02F97B1-5410-493E-9A0C-6993B1C7A31D}" ShortID="603763803">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_14" ID="{5E9EF8D4-2E82-46AA-935C-70CDD31956AB}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_14.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="155376399"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_14" ID="{5E9EF8D4-2E82-46AA-935C-70CDD31956AB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_Run_15" ID="{3E5D3E69-D22F-45A0-83DD-3F752F9A144A}" ShortID="946841614">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_Run_15" ID="{1D886789-9BA9-4070-9FFF-7284939B92EB}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_Run_15.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="224730549"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_Run_15" ID="{1D886789-9BA9-4070-9FFF-7284939B92EB}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="Footsteps_Enemy_Walk" ID="{3BCD2DC3-CD63-4262-AFB5-C5D064A0EBFA}" ShortID="707836516">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Enemy_FS_Walk_1" ID="{AB051161-365C-4FB0-807A-FC3C9ADEAC7A}" ShortID="306455141">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_1" ID="{EAA4E7B7-B95D-4AE9-9A08-72AC93F72359}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="172784854"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_1" ID="{EAA4E7B7-B95D-4AE9-9A08-72AC93F72359}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_2" ID="{89BE8DCE-3CA0-4312-832C-689BE0634842}" ShortID="813191292">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_2" ID="{46BABC6D-2EAD-4D22-AFDF-1142E47297E6}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="373541664"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_2" ID="{46BABC6D-2EAD-4D22-AFDF-1142E47297E6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_3" ID="{830A6436-B57A-4EEB-86E8-975B1360732B}" ShortID="998575389">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_3" ID="{E86C83DD-896E-4C0E-B107-62670555866F}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="247105"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_3" ID="{E86C83DD-896E-4C0E-B107-62670555866F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_4" ID="{ACE8ABA2-3489-4476-8CFB-B90A1667E8D9}" ShortID="873820260">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_4" ID="{65F99BDD-C7D7-4D0D-905F-A2FC71B84EE4}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="949912543"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_4" ID="{65F99BDD-C7D7-4D0D-905F-A2FC71B84EE4}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_5" ID="{9578EB54-2378-44BB-BB94-5B8BA3469EB2}" ShortID="134743522">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_5" ID="{DE5DC3A7-23CF-4D82-BD90-97692F7344E7}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_5.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="215761319"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_5" ID="{DE5DC3A7-23CF-4D82-BD90-97692F7344E7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_6" ID="{59C4C7ED-DD5C-4A69-854D-10C820DAB5EC}" ShortID="388973563">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_6" ID="{6EE4DBF7-634A-4272-9308-F799104AFECA}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_6.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="665955711"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_6" ID="{6EE4DBF7-634A-4272-9308-F799104AFECA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_7" ID="{3BE6778F-DB49-48F4-9A39-249A23B4918D}" ShortID="762565771">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_7" ID="{87B20A27-D641-495F-AFD8-DBD8A24858BF}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_7.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="336462208"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_7" ID="{87B20A27-D641-495F-AFD8-DBD8A24858BF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_8" ID="{DB238353-87ED-476D-8FA1-C1CEEF098278}" ShortID="826868908">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_8" ID="{413AA58B-E975-4A4F-9504-D30BCB4808A9}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_8.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="431240169"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_8" ID="{413AA58B-E975-4A4F-9504-D30BCB4808A9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_9" ID="{8854AC59-BA82-4271-B1D9-88BFE62450F1}" ShortID="386045417">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_9" ID="{1F5ED2C2-A21C-4277-9A44-5FA432A417AA}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_9.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="207954573"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_9" ID="{1F5ED2C2-A21C-4277-9A44-5FA432A417AA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_10" ID="{42B0AF53-EC72-4DCA-B83A-CE31EA4E4E82}" ShortID="156423602">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_10" ID="{F5053A6B-DBF0-4287-9EF1-CE8E17D6E6B0}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_10.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="220485702"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_10" ID="{F5053A6B-DBF0-4287-9EF1-CE8E17D6E6B0}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_11" ID="{2CD72EBC-7174-4257-BA7A-AACAA2BA6C12}" ShortID="489063172">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_11" ID="{17D7720F-D60D-437C-B700-5F2FCA889A95}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_11.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="744193496"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_11" ID="{17D7720F-D60D-437C-B700-5F2FCA889A95}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_12" ID="{231AE74B-CF22-45F8-8F3C-82ED21EE17A8}" ShortID="401055471">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_12" ID="{C4C35175-3956-4DF9-AC77-C1AD493C72BC}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_12.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="514807868"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_12" ID="{C4C35175-3956-4DF9-AC77-C1AD493C72BC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_13" ID="{17DCCF1A-5A7E-408C-9C19-421C3219B4E7}" ShortID="456852840">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_13" ID="{83823E70-7211-46B8-A05D-3A631C2C275F}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_13.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="502246627"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_13" ID="{83823E70-7211-46B8-A05D-3A631C2C275F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_14" ID="{74A55A95-EB5C-4F16-8DC8-EF20656689DE}" ShortID="277781349">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_14" ID="{299C2ECC-BC67-4EB5-9451-9A93D836978B}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_14.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="154482283"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_14" ID="{299C2ECC-BC67-4EB5-9451-9A93D836978B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_15" ID="{9B8822B5-1A59-42F3-BD3A-9DD46488D082}" ShortID="399002548">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_15" ID="{3CCEC0EF-525F-40ED-B1A2-24F02EA47897}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_15.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="651380794"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_15" ID="{3CCEC0EF-525F-40ED-B1A2-24F02EA47897}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_Squeak1" ID="{DB908010-391C-4B7D-B49D-F093E8479917}" ShortID="321111483">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_Squeak1" ID="{526C5C07-1E01-4F53-9F7D-0DC8C805B227}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_Squeak1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="375137752"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_Squeak1" ID="{526C5C07-1E01-4F53-9F7D-0DC8C805B227}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_Squeak2" ID="{33929DB0-41F2-491C-BAE0-7D0B3C7B6956}" ShortID="605595375">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_Squeak2" ID="{82A4B58F-5185-4837-9254-A1FD72703CA9}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_Squeak2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="559346632"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_Squeak2" ID="{82A4B58F-5185-4837-9254-A1FD72703CA9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_Squeak3" ID="{95A09E67-7749-4B8C-B37B-87A8F9096327}" ShortID="204289143">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_Squeak3" ID="{D0CE63D4-5896-450F-AE3B-F50A21D05028}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_Squeak3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="977560447"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_Squeak3" ID="{D0CE63D4-5896-450F-AE3B-F50A21D05028}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_Squeak4" ID="{8C12EBA9-BBA4-4ACB-A21B-AEBD76BB63A0}" ShortID="763804768">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_Squeak4" ID="{FB4225DB-C7E2-4426-AD34-107A6BE72F1D}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_Squeak4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="828072538"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_Squeak4" ID="{FB4225DB-C7E2-4426-AD34-107A6BE72F1D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Enemy_FS_Walk_Squeak5" ID="{B24EBA8B-CC3A-480E-85B2-D5D2BF63F8D3}" ShortID="643078393">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Enemy_FS_Walk_Squeak5" ID="{60F111EE-9674-4F76-8BF9-79C2F98E7450}">
+									<Language>SFX</Language>
+									<AudioFile>Enemy_FS_Walk_Squeak5.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1039315239"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Enemy_FS_Walk_Squeak5" ID="{60F111EE-9674-4F76-8BF9-79C2F98E7450}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

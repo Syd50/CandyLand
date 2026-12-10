@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{0711B3B6-2300-47D6-BDDE-474EA4DFF38D}" SchemaVersion="123" RootDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" ParentDocumentID="{194FCB59-1E00-41C4-82EE-DBA16D7FD420}">
+	<Events>
+		<WorkUnit Name="Boy_DX" ID="{0711B3B6-2300-47D6-BDDE-474EA4DFF38D}" OwnerID="{194FCB59-1E00-41C4-82EE-DBA16D7FD420}" PersistMode="Nested"/>
+	</Events>
+</WwiseDocument>

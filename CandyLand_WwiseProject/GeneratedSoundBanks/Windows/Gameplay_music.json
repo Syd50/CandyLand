@@ -1,0 +1,262 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "2322231365",
+    "Type": "User",
+    "GUID": "{34E1499F-DBAD-4BD4-B547-CCA762DEEC82}",
+    "Language": "SFX",
+    "Hash": "{43DA9270-7659-B319-80C5-39B5ED15C52B}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Gameplay_music",
+    "ShortName": "Gameplay_music",
+    "Path": "Gameplay_music.bnk",
+    "Media": [
+     {
+      "Id": "67428917",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "CaughtSound.wav",
+      "CachePath": "EE/{EE2C18FE-265C-057D-CCBC-F1BBFFD5C8C9}.wem"
+     },
+     {
+      "Id": "155062220",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Transition_Speed.wav",
+      "CachePath": "31/{31EA1D74-503E-C642-581E-EAB055DA0688}.wem"
+     },
+     {
+      "Id": "242632183",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Candyland_InGame_V3_Scarier_TENSION LAYER.wav",
+      "CachePath": "8E/{8E01A00C-2568-8530-DD51-A0B4896368CE}.wem"
+     },
+     {
+      "Id": "507583009",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Candyland_InGame_V3.wav",
+      "CachePath": "29/{29311FEA-B861-8ACF-A068-DB0D3F257603}.wem"
+     },
+     {
+      "Id": "717543675",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Candyland_InGame_V3_Scarier_RADIO.wav",
+      "CachePath": "C1/{C1A9567C-FE10-4243-5428-B5E114A99136}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "1731745708",
+      "Name": "MainGame",
+      "ObjectPath": "\\Events\\Default Work Unit\\MainGame",
+      "GUID": "{BFF17158-077D-4EFF-9D2C-1EE6B462ECA5}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "155062220"
+       }
+      ],
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3656907969",
+         "Id": "670611050",
+         "GUID": "{D884ED76-D31E-43F6-88DC-9CA0B4259928}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "507583009"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3656907969",
+         "Id": "3214304800",
+         "GUID": "{65874624-7D72-4942-9C28-16BFEC28641D}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "242632183"
+         },
+         {
+          "Id": "717543675"
+         }
+        ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3656907969",
+         "Id": "748895195",
+         "GUID": "{FEA45458-43E4-455C-A06A-CE5289FA8CE7}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "507583009"
+         }
+        ]
+       }
+      ],
+      "ActionSetState": [
+       {
+        "GroupId": "3656907969",
+        "Id": "670611050",
+        "Name": "Neutral",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Neutral",
+        "GUID": "{D884ED76-D31E-43F6-88DC-9CA0B4259928}"
+       }
+      ]
+     },
+     {
+      "Id": "4026238592",
+      "Name": "MainGameCaught",
+      "ObjectPath": "\\Events\\Default Work Unit\\MainGameCaught",
+      "GUID": "{6EB501CF-F8BB-497A-B815-0CA7AC80C88F}",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "67428917"
+       }
+      ],
+      "SwitchContainers": [],
+      "ActionSetState": [
+       {
+        "GroupId": "3656907969",
+        "Id": "816373421",
+        "Name": "Caught",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Caught",
+        "GUID": "{FE98E702-4831-4869-A5B4-AF16712F1C8A}"
+       }
+      ]
+     },
+     {
+      "Id": "34945409",
+      "Name": "MainGameNeutral",
+      "ObjectPath": "\\Events\\Default Work Unit\\MainGameNeutral",
+      "GUID": "{F234E2D7-0CCE-49B0-90FF-7A10E509F91B}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "3656907969",
+        "Id": "670611050",
+        "Name": "Neutral",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Neutral",
+        "GUID": "{D884ED76-D31E-43F6-88DC-9CA0B4259928}"
+       }
+      ]
+     },
+     {
+      "Id": "2561038611",
+      "Name": "MainGameSpotted",
+      "ObjectPath": "\\Events\\Default Work Unit\\MainGameSpotted",
+      "GUID": "{E285706B-4899-4F56-AD5E-C8B4CD19C064}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "3656907969",
+        "Id": "3214304800",
+        "Name": "Spotted",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Spotted",
+        "GUID": "{65874624-7D72-4942-9C28-16BFEC28641D}"
+       }
+      ]
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "2713585638",
+      "Name": "BearDistance",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\BearDistance",
+      "GUID": "{5546D9DE-E8E8-47E6-A4BA-E4318E5265E9}"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "3656907969",
+      "Name": "InGameState",
+      "ObjectPath": "\\States\\Default Work Unit\\InGameState",
+      "GUID": "{B7A86572-EA58-45A1-8113-4989AF9021FC}",
+      "States": [
+       {
+        "Id": "45212147",
+        "Name": "CutsceneDancing",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneDancing",
+        "GUID": "{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}"
+       },
+       {
+        "Id": "670611050",
+        "Name": "Neutral",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Neutral",
+        "GUID": "{D884ED76-D31E-43F6-88DC-9CA0B4259928}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\None",
+        "GUID": "{FEA45458-43E4-455C-A06A-CE5289FA8CE7}"
+       },
+       {
+        "Id": "816373421",
+        "Name": "Caught",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Caught",
+        "GUID": "{FE98E702-4831-4869-A5B4-AF16712F1C8A}"
+       },
+       {
+        "Id": "904410173",
+        "Name": "CutsceneVictory",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneVictory",
+        "GUID": "{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}"
+       },
+       {
+        "Id": "1125500713",
+        "Name": "Intro",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Intro",
+        "GUID": "{B34A514D-87F5-481F-9908-3F72CA63B416}"
+       },
+       {
+        "Id": "1223416582",
+        "Name": "CutsceneKilled",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneKilled",
+        "GUID": "{035A9711-7B98-43F2-8CA0-9A59F51A746E}"
+       },
+       {
+        "Id": "2607556080",
+        "Name": "Menu",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
+        "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+       },
+       {
+        "Id": "3214304800",
+        "Name": "Spotted",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Spotted",
+        "GUID": "{65874624-7D72-4942-9C28-16BFEC28641D}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{1526C392-AFA8-2039-E04A-8BBEF4DEADE4}"
+ }
+}

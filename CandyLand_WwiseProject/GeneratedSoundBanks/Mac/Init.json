@@ -1,0 +1,121 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "1355168291",
+    "Type": "User",
+    "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
+    "Language": "SFX",
+    "Hash": "{04D49C2B-60ED-431A-B60F-9FE105FF5D77}",
+    "ObjectPath": "Init",
+    "ShortName": "Init",
+    "Path": "Init.bnk",
+    "Plugins": {
+     "AudioDevices": [
+      {
+       "Id": "2317455096",
+       "Name": "No_Output",
+       "ObjectPath": "\\Audio Devices\\Default Work Unit\\No_Output",
+       "GUID": "{5CDA80B5-A6F3-42DB-B9BD-07190968F192}",
+       "LibName": "No Output",
+       "LibId": "11862023"
+      },
+      {
+       "Id": "3859886410",
+       "Name": "System",
+       "ObjectPath": "\\Audio Devices\\Default Work Unit\\System",
+       "GUID": "{4DC02755-E077-4458-A26D-535D26D43AD6}",
+       "LibName": "System",
+       "LibId": "11403271"
+      }
+     ]
+    },
+    "Busses": [
+     {
+      "Id": "3803692087",
+      "Name": "Master Audio Bus",
+      "ObjectPath": "\\Master-Mixer Hierarchy\\Default Work Unit\\Master Audio Bus",
+      "GUID": "{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "2713585638",
+      "Name": "BearDistance",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\BearDistance",
+      "GUID": "{5546D9DE-E8E8-47E6-A4BA-E4318E5265E9}"
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "3656907969",
+      "Name": "InGameState",
+      "ObjectPath": "\\States\\Default Work Unit\\InGameState",
+      "GUID": "{B7A86572-EA58-45A1-8113-4989AF9021FC}",
+      "States": [
+       {
+        "Id": "45212147",
+        "Name": "CutsceneDancing",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneDancing",
+        "GUID": "{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}"
+       },
+       {
+        "Id": "670611050",
+        "Name": "Neutral",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Neutral",
+        "GUID": "{D884ED76-D31E-43F6-88DC-9CA0B4259928}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\None",
+        "GUID": "{FEA45458-43E4-455C-A06A-CE5289FA8CE7}"
+       },
+       {
+        "Id": "816373421",
+        "Name": "Caught",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Caught",
+        "GUID": "{FE98E702-4831-4869-A5B4-AF16712F1C8A}"
+       },
+       {
+        "Id": "904410173",
+        "Name": "CutsceneVictory",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneVictory",
+        "GUID": "{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}"
+       },
+       {
+        "Id": "1125500713",
+        "Name": "Intro",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Intro",
+        "GUID": "{B34A514D-87F5-481F-9908-3F72CA63B416}"
+       },
+       {
+        "Id": "1223416582",
+        "Name": "CutsceneKilled",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneKilled",
+        "GUID": "{035A9711-7B98-43F2-8CA0-9A59F51A746E}"
+       },
+       {
+        "Id": "2607556080",
+        "Name": "Menu",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
+        "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+       },
+       {
+        "Id": "3214304800",
+        "Name": "Spotted",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Spotted",
+        "GUID": "{65874624-7D72-4942-9C28-16BFEC28641D}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{CC9EDC68-2DE4-5160-039E-05ADB62C212D}"
+ }
+}

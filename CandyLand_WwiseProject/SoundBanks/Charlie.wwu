@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{9AC7C52F-3F65-40BC-ADC6-79DA0AD50372}" SchemaVersion="123">
+	<SoundBanks>
+		<WorkUnit Name="Charlie" ID="{9AC7C52F-3F65-40BC-ADC6-79DA0AD50372}" PersistMode="Standalone">
+			<ChildrenList>
+				<WorkUnit Name="CharlieSoundbank" ID="{BE86C842-B9AC-4CDE-8B34-F6DD93D0630F}" PersistMode="Reference"/>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

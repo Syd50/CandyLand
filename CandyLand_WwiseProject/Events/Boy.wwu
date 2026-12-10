@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{2DE8F8EB-727D-4674-98B4-7C7117BAE114}" SchemaVersion="123" RootDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" ParentDocumentID="{C5D68A30-DF10-4371-85EE-3CC8B1D5C99B}">
+	<Events>
+		<WorkUnit Name="Boy" ID="{2DE8F8EB-727D-4674-98B4-7C7117BAE114}" OwnerID="{C5D68A30-DF10-4371-85EE-3CC8B1D5C99B}" PersistMode="Nested">
+			<ChildrenList>
+				<Event Name="FootstepsBoy_Creep" ID="{C14BA9CF-8C6F-4EDA-B6CE-DFB731F957E7}">
+					<ChildrenList>
+						<Action Name="" ID="{87884018-6E55-4E36-B8CA-8BE93532D1F5}" ShortID="510476320">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps_Boy_Creep" ID="{A55B6EFE-4592-4DF6-8216-DB42F5E90242}" WorkUnitID="{8BE5F231-DC7D-4128-B108-A487D3E1EFF3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="FootstepsBoy_Walk" ID="{9C993AE1-D8CB-4A39-A9A4-10A6AF4CDB8F}">
+					<ChildrenList>
+						<Action Name="" ID="{02161397-A24D-4518-82A7-19C800868340}" ShortID="530356148">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps_Boy_Walk" ID="{CF69B930-B6EF-4FDF-97AE-A5AF34DCE79B}" WorkUnitID="{8BE5F231-DC7D-4128-B108-A487D3E1EFF3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="FootstepshBoy_Run" ID="{26D7EF43-A842-48BB-A89D-167D81169D44}">
+					<ChildrenList>
+						<Action Name="" ID="{979F6395-E236-4388-B3CF-2DDE9CC27485}" ShortID="618377757">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Footsteps_Boy_Run" ID="{33179E5C-CC9B-43D8-8314-EAD77D3508C7}" WorkUnitID="{8BE5F231-DC7D-4128-B108-A487D3E1EFF3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="JumpBoy_Up" ID="{8370CED9-F9A9-4114-BFF0-7B561A7BFDA4}">
+					<ChildrenList>
+						<Action Name="" ID="{C0005187-33CF-4A02-936D-3E716CEE4992}" ShortID="891808596">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Jump_Up" ID="{C5E83CD8-43E6-48D3-B70C-EABCF72CA6A4}" WorkUnitID="{8BE5F231-DC7D-4128-B108-A487D3E1EFF3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="JumpBoy_Down" ID="{BF4301A7-EFEA-479A-BD0E-4820A9E64D74}">
+					<ChildrenList>
+						<Action Name="" ID="{B6B4B0ED-C2FF-4FBA-9AAD-41621A43AE3C}" ShortID="216404679">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Jump_Land" ID="{F3530FDD-FC77-489A-BAEB-1EF1BC979740}" WorkUnitID="{8BE5F231-DC7D-4128-B108-A487D3E1EFF3}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

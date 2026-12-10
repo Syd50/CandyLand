@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{DD0DD3E2-EECE-41B7-A505-BBD226EEB565}" SchemaVersion="123" RootDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" ParentDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}">
+	<Events>
+		<WorkUnit Name="Miscellaneous" ID="{DD0DD3E2-EECE-41B7-A505-BBD226EEB565}" OwnerID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" PersistMode="Nested">
+			<ChildrenList>
+				<Event Name="Bump_Impact" ID="{A2F19A65-9E44-4F0F-8586-E57076EE394E}">
+					<ChildrenList>
+						<Action Name="" ID="{D23A7244-4E0D-4614-9EA1-8CE77D23686A}" ShortID="37317116">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Bump_Impacts" ID="{1A189DF6-081D-4E36-98D1-9D0A3783BBDE}" WorkUnitID="{C4378F08-6F6A-4E31-921D-5E0AD771979D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

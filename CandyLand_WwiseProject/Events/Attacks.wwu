@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{683958C3-EBC9-4D72-878A-EF23F550EA4C}" SchemaVersion="123" RootDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" ParentDocumentID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}">
+	<Events>
+		<WorkUnit Name="Attacks" ID="{683958C3-EBC9-4D72-878A-EF23F550EA4C}" OwnerID="{DBD4146A-5A64-4511-B990-72F1C568DAA8}" PersistMode="Nested">
+			<ChildrenList>
+				<Event Name="Throw_Toy" ID="{2E0CF78F-155B-4917-8687-CA2F0229D3DB}">
+					<ChildrenList>
+						<Action Name="" ID="{5F5850C0-2E32-4C4F-BC86-4774ED7D45C4}" ShortID="680984201">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Toy_Throw" ID="{50CD8A77-C1E2-4D77-BCEC-BCC88B5A7424}" WorkUnitID="{58B2E338-6CBC-42ED-8DF9-478ED17E205E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Fire_Gun" ID="{43873887-9B06-4AB3-93BB-1879054E70FF}"/>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

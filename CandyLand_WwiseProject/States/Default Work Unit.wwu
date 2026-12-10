@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}" SchemaVersion="123">
 	<States>
-		<WorkUnit Name="Default Work Unit" ID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{30256DC7-77A5-44CD-92F1-CABA83906C3E}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="InGameState" ID="{B7A86572-EA58-45A1-8113-4989AF9021FC}">
+					<ChildrenList>
+						<State Name="None" ID="{FEA45458-43E4-455C-A06A-CE5289FA8CE7}"/>
+						<State Name="Neutral" ID="{D884ED76-D31E-43F6-88DC-9CA0B4259928}"/>
+						<State Name="Spotted" ID="{65874624-7D72-4942-9C28-16BFEC28641D}"/>
+						<State Name="Caught" ID="{FE98E702-4831-4869-A5B4-AF16712F1C8A}"/>
+						<State Name="Menu" ID="{A97BE93D-DAD7-4212-B662-19BB997CAE28}"/>
+						<State Name="CutsceneDancing" ID="{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}"/>
+						<State Name="CutsceneVictory" ID="{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}"/>
+						<State Name="CutsceneKilled" ID="{035A9711-7B98-43F2-8CA0-9A59F51A746E}"/>
+						<State Name="Intro" ID="{B34A514D-87F5-481F-9908-3F72CA63B416}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
 	</States>
 </WwiseDocument>

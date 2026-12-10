@@ -1,0 +1,843 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}" SchemaVersion="123" RootDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" ParentDocumentID="{626527F8-D80E-453C-93CB-9949C8EF2021}">
+	<AudioObjects>
+		<WorkUnit Name="Boy_DX" ID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}" OwnerID="{626527F8-D80E-453C-93CB-9949C8EF2021}" PersistMode="Nested">
+			<ChildrenList>
+				<RandomSequenceContainer Name="A" ID="{024D3851-A5B0-4DE8-B174-9A54344D3A45}" ShortID="836304593">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_A_1" ID="{B6E52AEE-4A2C-4C85-A7A0-45D66E754C7B}" ShortID="300689174">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_A_1" ID="{C86E43BB-04B4-4439-A8A7-F2923555C127}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_A_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="719788775"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_A_1" ID="{C86E43BB-04B4-4439-A8A7-F2923555C127}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_A_2" ID="{6EA3E650-9D54-43C0-A0D1-F12B792B3043}" ShortID="764720706">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_A_2" ID="{59DD69DE-8B00-4A6E-843A-F0851AA5244B}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_A_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="11506506"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_A_2" ID="{59DD69DE-8B00-4A6E-843A-F0851AA5244B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_A_Mumble_1" ID="{00DF38E2-87FB-4A0A-8374-96627303D59E}" ShortID="563168216">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_A_Mumble_1" ID="{C70C2BED-9090-4C73-A4A8-AB4C561A1BDC}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_A_Mumble_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="818516906"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_A_Mumble_1" ID="{C70C2BED-9090-4C73-A4A8-AB4C561A1BDC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_A_Mumble_2" ID="{06C163F8-2DC8-498A-B7B6-832AADDA9FFE}" ShortID="604204683">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_A_Mumble_2" ID="{6AEF8A64-F952-4472-98CC-DE0CD25D0691}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_A_Mumble_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="356254034"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_A_Mumble_2" ID="{6AEF8A64-F952-4472-98CC-DE0CD25D0691}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="B" ID="{60F6036A-3563-4352-A7A6-5659F6DBE012}" ShortID="1044030682">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="C" ID="{1C5E5CBA-E98D-4573-8897-046CCB6EDEE7}" ShortID="165063224">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_C_1" ID="{398F92E9-B3F8-4A47-97F5-E12384B159D9}" ShortID="539094494">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_C_1" ID="{BD23DB43-1E0A-42D5-8CE4-5B3AB86E0510}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_C_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="774622032"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_C_1" ID="{BD23DB43-1E0A-42D5-8CE4-5B3AB86E0510}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="D" ID="{DD8CAD71-8733-4A7F-B157-AA32CC6DCBC3}" ShortID="619497786">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_D_1" ID="{935D5BB3-D9D0-448E-9179-E1EAB3ABF124}" ShortID="391935020">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_D_1" ID="{28DDFA5C-1D76-4C4D-B9E6-702C8422AFE7}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_D_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="989075088"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_D_1" ID="{28DDFA5C-1D76-4C4D-B9E6-702C8422AFE7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_D_2" ID="{ECA732B2-396D-4FD1-BED4-F7A1376348E0}" ShortID="775078007">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_D_2" ID="{3904A6F5-F8ED-4943-B841-AE247D964585}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_D_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="192269990"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_D_2" ID="{3904A6F5-F8ED-4943-B841-AE247D964585}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="E" ID="{2F04D4BA-363D-4E7D-99E8-814F3F209AFD}" ShortID="76137194">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_E_1" ID="{34FD1641-E67D-4E56-9D6B-BCD300381AB5}" ShortID="849724744">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_E_1" ID="{386A1DDC-FBBA-4F07-BA10-105E0DCBBC07}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_E_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="969468567"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_E_1" ID="{386A1DDC-FBBA-4F07-BA10-105E0DCBBC07}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_E_2" ID="{D95E7FF1-6A1E-4105-9E30-E325B9E078EB}" ShortID="863722468">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_E_2" ID="{6566D7F3-E423-4BF8-B3EB-7A4F8E0BC5F9}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_E_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="751914953"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_E_2" ID="{6566D7F3-E423-4BF8-B3EB-7A4F8E0BC5F9}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="F" ID="{95D664C4-B7BE-42E0-A3F2-529323242A06}" ShortID="930957477">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_F_1" ID="{F33811C4-51A3-4506-839A-F38DC972950D}" ShortID="392071226">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_F_1" ID="{475821BF-41FA-4C78-82BC-37CCB13DC470}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_F_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="158381344"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_F_1" ID="{475821BF-41FA-4C78-82BC-37CCB13DC470}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_F_2" ID="{054220FC-C88F-4B8E-A431-304574E3A8F8}" ShortID="633474188">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_F_2" ID="{1B0273FC-CD04-4357-B891-A5D878F32ECC}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_F_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="201820612"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_F_2" ID="{1B0273FC-CD04-4357-B891-A5D878F32ECC}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="G" ID="{40081B92-5E37-4755-ADB0-8C19FEF1AB80}" ShortID="322911468">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_G_1" ID="{5FB65517-F06F-42C4-96A4-B33D0A12CA5A}" ShortID="241871754">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_G_1" ID="{50B6BE31-5C86-466A-896C-46F24DF99F28}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_G_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="11469363"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_G_1" ID="{50B6BE31-5C86-466A-896C-46F24DF99F28}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_G_2" ID="{C6F34F02-3A5E-4332-937C-5D06B753A9DA}" ShortID="462526672">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_G_2" ID="{0ABEFAD0-92EE-4906-BD0E-0953205DE708}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_G_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1009664214"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_G_2" ID="{0ABEFAD0-92EE-4906-BD0E-0953205DE708}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="H" ID="{1ACC1F06-2CDD-4529-90E0-0F03DC3CB177}" ShortID="305493164">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_H_-AhFuck_1" ID="{C0974607-21D6-4083-9230-BE15B8BCC0DD}" ShortID="880005403">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_H_-AhFuck_1" ID="{DCE78F60-BA80-47FA-AF04-3865AAF42F58}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_H_-AhFuck_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="988308806"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_H_-AhFuck_1" ID="{DCE78F60-BA80-47FA-AF04-3865AAF42F58}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_H_-AhFuck_2" ID="{45777FC2-B316-4A84-B119-389741A75EEB}" ShortID="23678673">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_H_-AhFuck_2" ID="{AA5886F4-87FB-415E-A059-C03B57B6FE6A}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_H_-AhFuck_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="865718095"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_H_-AhFuck_2" ID="{AA5886F4-87FB-415E-A059-C03B57B6FE6A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_H_-AhFuck_3" ID="{5FD68DAE-CC73-4186-9967-E8DAFBCA0623}" ShortID="1006201871">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_H_-AhFuck_3" ID="{4AAA2D60-7AE6-4207-B103-337D76FDF605}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_H_-AhFuck_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="132643135"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_H_-AhFuck_3" ID="{4AAA2D60-7AE6-4207-B103-337D76FDF605}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_H_1" ID="{F9A71533-2C02-4105-ABD7-4ACFA27CDB4C}" ShortID="97975200">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_H_1" ID="{1F3F64BC-7DCF-4A8C-9623-1597B6F619EF}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_H_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="444059392"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_H_1" ID="{1F3F64BC-7DCF-4A8C-9623-1597B6F619EF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_H_2" ID="{376D2630-2DCB-4D39-A1A7-3ABC7B6E2611}" ShortID="992213363">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_H_2" ID="{89EB5937-5558-48B1-BD81-53DE2738028E}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_H_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="778207282"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_H_2" ID="{89EB5937-5558-48B1-BD81-53DE2738028E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="I" ID="{55A066FD-C043-44BE-8DD0-0D9EBEC6DDEA}" ShortID="37465966">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_I_1" ID="{F7620D77-C3FA-491E-9AE5-F8C57C8FB43C}" ShortID="1043855205">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_I_1" ID="{394B292E-3930-4B4A-89FF-94A61E1012AA}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_I_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="329294217"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_I_1" ID="{394B292E-3930-4B4A-89FF-94A61E1012AA}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_I_2" ID="{2EEB7320-5276-442B-92FC-990E4A1033E6}" ShortID="417565979">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_I_2" ID="{972EE1E4-62CF-4434-81A9-42D260D136E2}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_I_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="995182436"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_I_2" ID="{972EE1E4-62CF-4434-81A9-42D260D136E2}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_I_3" ID="{36DFB6C3-3450-45B6-8E90-E8BB685AEED3}" ShortID="308468605">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_I_3" ID="{79CD8BAA-8EAF-471C-8B3E-6D094B1C67B8}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_I_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="161217085"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_I_3" ID="{79CD8BAA-8EAF-471C-8B3E-6D094B1C67B8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_I_4" ID="{8F6A27EE-D278-4A00-84F7-CC0402E441A0}" ShortID="1029585078">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_I_4" ID="{B6FBA829-F85A-4F73-B646-97382B0826BE}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_I_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="298638654"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_I_4" ID="{B6FBA829-F85A-4F73-B646-97382B0826BE}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="J" ID="{3D61AD0D-13AE-4DB0-9AC8-2D6D46FAC8D1}" ShortID="759007091">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_J_1" ID="{D3BDD694-8469-4F5A-8777-3EB81F27B1CB}" ShortID="789190433">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_J_1" ID="{ECBA51E5-CD9B-4E09-B066-75788E763BC7}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_J_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1010505693"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_J_1" ID="{ECBA51E5-CD9B-4E09-B066-75788E763BC7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_J_2" ID="{13B173D4-A2F9-44DD-8F27-803DFBE0C64B}" ShortID="332202491">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_J_2" ID="{42079A77-7F58-4E2B-AB1A-192BB498F66A}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_J_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1068341308"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_J_2" ID="{42079A77-7F58-4E2B-AB1A-192BB498F66A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_J_3" ID="{F793AC97-56C9-40E3-A83D-BD3A73A30893}" ShortID="575376688">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_J_3" ID="{77DC62CD-DDA5-464C-B01B-279C82AAFBF8}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_J_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="818425125"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_J_3" ID="{77DC62CD-DDA5-464C-B01B-279C82AAFBF8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+				<RandomSequenceContainer Name="K" ID="{28FE9D29-B35A-42F4-B4E6-0BE0FAB3E926}" ShortID="983232112">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Boy_DX_K_1" ID="{B1A0AE2C-FC57-4C41-BC44-DA9D3D4F6FFC}" ShortID="531322464">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_K_1" ID="{4CFB58D2-7610-4FFB-A184-BEBD9905DA0B}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_K_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="918277176"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_K_1" ID="{4CFB58D2-7610-4FFB-A184-BEBD9905DA0B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_K_2" ID="{9B3DB06C-88E8-4AA8-8B2F-CECD3488FFD6}" ShortID="648029568">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_K_2" ID="{7D37A060-D9E0-4694-B690-09ED8F9139F0}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_K_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="150239116"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_K_2" ID="{7D37A060-D9E0-4694-B690-09ED8F9139F0}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_K_3" ID="{CEBA7B39-B5C3-4AFB-98F0-CF9CB450AF93}" ShortID="518493827">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_K_3" ID="{48F14501-AB9F-44FC-86B7-D6585CE44DF2}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_K_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="986532096"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_K_3" ID="{48F14501-AB9F-44FC-86B7-D6585CE44DF2}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_K_4" ID="{3CA7E486-A961-451E-B036-0A1E4DC44B98}" ShortID="384156010">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_K_4" ID="{466650B3-C0C8-49E4-9A9D-C7F71AA3842C}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_K_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="40411592"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_K_4" ID="{466650B3-C0C8-49E4-9A9D-C7F71AA3842C}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_K_5" ID="{EFA13738-4D10-45A2-BD45-77B805C8A805}" ShortID="395501689">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_K_5" ID="{491261AC-6F6D-4FBD-AC16-6E03BF22B2AF}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_K_5.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1350107"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_K_5" ID="{491261AC-6F6D-4FBD-AC16-6E03BF22B2AF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_K_6" ID="{3AB0A574-CDF9-434E-8D98-50728FA921C7}" ShortID="415340429">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_K_6" ID="{00667996-6583-4253-9D14-2FF11403C2A0}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_K_6.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="935956988"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_K_6" ID="{00667996-6583-4253-9D14-2FF11403C2A0}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Boy_DX_K_7" ID="{40963125-5B11-46B1-AB6E-B7B49E2B9BEF}" ShortID="251596540">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Boy_DX_K_7" ID="{8EC5E732-9F3A-46A0-8D81-700733B3EF59}">
+									<Language>SFX</Language>
+									<AudioFile>Boy_DX_K_7.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1037894124"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Boy_DX_K_7" ID="{8EC5E732-9F3A-46A0-8D81-700733B3EF59}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

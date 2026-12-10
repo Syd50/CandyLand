@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C4378F08-6F6A-4E31-921D-5E0AD771979D}" SchemaVersion="123" RootDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" ParentDocumentID="{095CCA6F-E737-46FE-A393-362ED1E26C56}">
+	<AudioObjects>
+		<WorkUnit Name="Miscellaneous" ID="{C4378F08-6F6A-4E31-921D-5E0AD771979D}" OwnerID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" PersistMode="Nested">
+			<ChildrenList>
+				<RandomSequenceContainer Name="Bump_Impacts" ID="{1A189DF6-081D-4E36-98D1-9D0A3783BBDE}" ShortID="604296639">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="shelf_bump_1" ID="{05315287-69DF-46F3-BF48-6D4698B78BDD}" ShortID="381179671">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="shelf_bump_1" ID="{D4FF2DCC-80BB-4AF8-95F4-8840F7B4BA61}">
+									<Language>SFX</Language>
+									<AudioFile>shelf_bump_1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="922085900"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="shelf_bump_1" ID="{D4FF2DCC-80BB-4AF8-95F4-8840F7B4BA61}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="shelf_bump_2" ID="{C4D140B6-38F1-439F-A322-4FE2FD5663F2}" ShortID="208766840">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="shelf_bump_2" ID="{8C117DE0-F8B3-42C5-8ED4-E8B3C9378D69}">
+									<Language>SFX</Language>
+									<AudioFile>shelf_bump_2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="553863419"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="shelf_bump_2" ID="{8C117DE0-F8B3-42C5-8ED4-E8B3C9378D69}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="shelf_bump_3" ID="{45DC2C3A-4401-439C-8234-299CBC0F01F1}" ShortID="712959329">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="shelf_bump_3" ID="{3E14D006-4B79-4BAD-9377-3A2409D3805B}">
+									<Language>SFX</Language>
+									<AudioFile>shelf_bump_3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="172280483"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="shelf_bump_3" ID="{3E14D006-4B79-4BAD-9377-3A2409D3805B}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="shelf_bump_4" ID="{B8E0060B-B291-49E8-9FBE-A3687DE30AE8}" ShortID="490813106">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="shelf_bump_4" ID="{ADBCAFD2-BFCF-4F2D-A550-9EBDFBDEF1F0}">
+									<Language>SFX</Language>
+									<AudioFile>shelf_bump_4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="113148025"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="shelf_bump_4" ID="{ADBCAFD2-BFCF-4F2D-A550-9EBDFBDEF1F0}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="shelf_bump_5" ID="{63A626F2-AA03-4AFD-80CC-DC8AE40C01CD}" ShortID="161176349">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="shelf_bump_5" ID="{EBBF8064-2494-4495-81DA-CA425F1C2EA7}">
+									<Language>SFX</Language>
+									<AudioFile>shelf_bump_5.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="61072273"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="shelf_bump_5" ID="{EBBF8064-2494-4495-81DA-CA425F1C2EA7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="shelf_bump_6" ID="{0150DBF7-39C5-4402-BCD6-1747C677FEC2}" ShortID="919263939">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="shelf_bump_6" ID="{23572A27-3F96-4B15-89DC-2396F0ECE332}">
+									<Language>SFX</Language>
+									<AudioFile>shelf_bump_6.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="363922963"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="shelf_bump_6" ID="{23572A27-3F96-4B15-89DC-2396F0ECE332}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="shelf_bump_7" ID="{6C336F9E-3A37-4AF5-9DBF-C69FD5A718A8}" ShortID="467848387">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="shelf_bump_7" ID="{DB6BFE0D-C24D-4176-8CE4-3992C11A8A90}">
+									<Language>SFX</Language>
+									<AudioFile>shelf_bump_7.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="57761532"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="shelf_bump_7" ID="{DB6BFE0D-C24D-4176-8CE4-3992C11A8A90}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</RandomSequenceContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

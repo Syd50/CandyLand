@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" SchemaVersion="123">
+	<AudioObjects>
+		<WorkUnit Name="SoundDesign" ID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" PersistMode="Standalone">
+			<ChildrenList>
+				<WorkUnit Name="Boy_Moves" ID="{8BE5F231-DC7D-4128-B108-A487D3E1EFF3}" PersistMode="Reference"/>
+				<WorkUnit Name="Enemy_Moves" ID="{B22409CD-A39A-49F3-BD33-65F4F554251B}" PersistMode="Reference"/>
+				<WorkUnit Name="UI" ID="{B2459EB3-F158-418D-B9DD-C42E2B7BD13B}" PersistMode="Reference"/>
+				<WorkUnit Name="Attacks" ID="{58B2E338-6CBC-42ED-8DF9-478ED17E205E}" PersistMode="Reference"/>
+				<WorkUnit Name="Gun_FX" ID="{195AF2D6-58E0-4232-9123-F98472C688B7}" PersistMode="Reference"/>
+				<WorkUnit Name="Atmos" ID="{394051C3-45D7-41F2-BDB4-887EEFBB8B53}" PersistMode="Reference"/>
+				<WorkUnit Name="Dialogue" ID="{626527F8-D80E-453C-93CB-9949C8EF2021}" PersistMode="Reference"/>
+				<WorkUnit Name="Miscellaneous" ID="{C4378F08-6F6A-4E31-921D-5E0AD771979D}" PersistMode="Reference"/>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>
