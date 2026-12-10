@@ -3,7 +3,7 @@
   "Project": {
    "Name": "CandyLand_WwiseProject",
    "GUID": "{E0018858-9A6A-4EDD-839D-B8F14388A970}",
-   "Generator": "2024.1.16.9140"
+   "Generator": "2024.1.8.8898"
   },
   "CacheRoot": "../.cache",
   "Platforms": [
@@ -31,6 +31,6 @@
     "UseAsStandIn": "true"
    }
   ],
-  "FileHash": "{735AF45E-4260-A59A-9BE9-BA2FE20821B7}"
+  "FileHash": "{57864F66-1C34-BFFC-37D4-DBC0AA067B89}"
  }
 }
