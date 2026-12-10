@@ -1,6 +1,7 @@
 Event	ID	Name			Wwise Object Path	Notes
 	45212147	CutsceneDancing			\Default Work Unit\CutsceneDancing	
 	74074850	Bump_Impact			\SoundDesignWorkUnit\Miscellaneous\Bump_Impact	
+	336971538	Fire_Gun			\SoundDesignWorkUnit\Attacks\Fire_Gun	
 	904410173	CutsceneVictory			\Default Work Unit\CutsceneVictory	
 	1223416582	CutsceneKilled			\Default Work Unit\CutsceneKilled	
 	3554434311	Ammo			\Nats_Test_Events\Ammo	

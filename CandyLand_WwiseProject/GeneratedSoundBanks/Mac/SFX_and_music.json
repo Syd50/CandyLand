@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}",
     "Language": "SFX",
-    "Hash": "{F9B7ACF0-6AD2-FF9F-0F38-21E5E6C5738F}",
+    "Hash": "{ABC5AF01-DD19-8112-F7C6-75C6C8B49EBE}",
     "ObjectPath": "\\SoundBanks\\Natalia\\SFX_and_music",
     "ShortName": "SFX_and_music",
     "Path": "SFX_and_music.bnk",
@@ -190,6 +190,16 @@
       ]
      },
      {
+      "Id": "336971538",
+      "Name": "Fire_Gun",
+      "ObjectPath": "\\Events\\SoundDesignWorkUnit\\Attacks\\Fire_Gun",
+      "GUID": "{43873887-9B06-4AB3-93BB-1879054E70FF}",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
       "Id": "3604647259",
       "Name": "MainMenu",
       "ObjectPath": "\\Events\\Default Work Unit\\MainMenu",
@@ -287,6 +297,6 @@
     ]
    }
   ],
-  "FileHash": "{3A61E474-04CF-8D22-973E-EC32634CF3D2}"
+  "FileHash": "{CC65FBC1-0C2A-8AE0-5171-DEFDB969B7B4}"
  }
 }
