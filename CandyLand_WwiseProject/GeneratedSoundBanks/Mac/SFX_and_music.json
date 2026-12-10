@@ -1,0 +1,292 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Mac",
+  "BasePlatform": "Mac",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "154",
+  "SoundBanks": [
+   {
+    "Id": "1848688876",
+    "Type": "User",
+    "GUID": "{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}",
+    "Language": "SFX",
+    "Hash": "{F9B7ACF0-6AD2-FF9F-0F38-21E5E6C5738F}",
+    "ObjectPath": "\\SoundBanks\\Natalia\\SFX_and_music",
+    "ShortName": "SFX_and_music",
+    "Path": "SFX_and_music.bnk",
+    "Media": [
+     {
+      "Id": "57761532",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "shelf_bump_7.wav",
+      "CachePath": "47/{47ECC673-C971-67F7-9297-527574B603D2}.wem"
+     },
+     {
+      "Id": "61072273",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "shelf_bump_5.wav",
+      "CachePath": "15/{15749A6F-8CD9-BFB3-B828-B6DEF1A05708}.wem"
+     },
+     {
+      "Id": "113148025",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "shelf_bump_4.wav",
+      "CachePath": "11/{110DE8E0-B383-FBB5-7100-5B614D04C806}.wem"
+     },
+     {
+      "Id": "172280483",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "shelf_bump_3.wav",
+      "CachePath": "6A/{6AB95FC2-DA70-F86B-2E7C-33427CCCA132}.wem"
+     },
+     {
+      "Id": "363922963",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "shelf_bump_6.wav",
+      "CachePath": "58/{58333A9D-0019-933B-A058-4EBCCC5DA2DC}.wem"
+     },
+     {
+      "Id": "553863419",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "shelf_bump_2.wav",
+      "CachePath": "DD/{DDAB5A86-A0E8-226A-D7F3-92DAAFEF5DB1}.wem"
+     },
+     {
+      "Id": "922085900",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "shelf_bump_1.wav",
+      "CachePath": "01/{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem"
+     },
+     {
+      "Id": "983664643",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MenuTrack_V3.wav",
+      "CachePath": "60/{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem"
+     },
+     {
+      "Id": "1044498631",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "pickup_ammo.wav",
+      "CachePath": "8C/{8CABE360-9704-A230-D130-44BA7FAD2C8B}.wem"
+     }
+    ],
+    "Events": [
+     {
+      "Id": "3554434311",
+      "Name": "Ammo",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Ammo",
+      "GUID": "{0484E6CE-776C-4FA3-8359-8235E273DA73}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.1062083",
+      "DurationMax": "1.1062083",
+      "MediaRefs": [
+       {
+        "Id": "1044498631"
+       }
+      ]
+     },
+     {
+      "Id": "74074850",
+      "Name": "Bump_Impact",
+      "ObjectPath": "\\Events\\SoundDesignWorkUnit\\Miscellaneous\\Bump_Impact",
+      "GUID": "{A2F19A65-9E44-4F0F-8586-E57076EE394E}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.4317917",
+      "DurationMax": "3.5334792",
+      "MediaRefs": [
+       {
+        "Id": "57761532"
+       },
+       {
+        "Id": "61072273"
+       },
+       {
+        "Id": "113148025"
+       },
+       {
+        "Id": "172280483"
+       },
+       {
+        "Id": "363922963"
+       },
+       {
+        "Id": "553863419"
+       },
+       {
+        "Id": "922085900"
+       }
+      ]
+     },
+     {
+      "Id": "45212147",
+      "Name": "CutsceneDancing",
+      "ObjectPath": "\\Events\\Default Work Unit\\CutsceneDancing",
+      "GUID": "{5347D6D7-E6EA-49AC-BAF2-33F3B67D4491}",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "3656907969",
+        "Id": "45212147",
+        "Name": "CutsceneDancing",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneDancing",
+        "GUID": "{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}"
+       }
+      ]
+     },
+     {
+      "Id": "1223416582",
+      "Name": "CutsceneKilled",
+      "ObjectPath": "\\Events\\Default Work Unit\\CutsceneKilled",
+      "GUID": "{293E3F7E-F677-4680-A0F2-E6C758C64945}",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "3656907969",
+        "Id": "1223416582",
+        "Name": "CutsceneKilled",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneKilled",
+        "GUID": "{035A9711-7B98-43F2-8CA0-9A59F51A746E}"
+       }
+      ]
+     },
+     {
+      "Id": "904410173",
+      "Name": "CutsceneVictory",
+      "ObjectPath": "\\Events\\Default Work Unit\\CutsceneVictory",
+      "GUID": "{847D3342-E61A-455C-BD2E-9D7143AD5FE1}",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetState": [
+       {
+        "GroupId": "3656907969",
+        "Id": "904410173",
+        "Name": "CutsceneVictory",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneVictory",
+        "GUID": "{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}"
+       }
+      ]
+     },
+     {
+      "Id": "3604647259",
+      "Name": "MainMenu",
+      "ObjectPath": "\\Events\\Default Work Unit\\MainMenu",
+      "GUID": "{E178C4DE-CDB2-4A88-B568-7D811C26A6E0}",
+      "DurationType": "Infinite",
+      "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "3656907969",
+         "Id": "2607556080",
+         "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "983664643"
+         }
+        ]
+       }
+      ],
+      "ActionSetState": [
+       {
+        "GroupId": "3656907969",
+        "Id": "2607556080",
+        "Name": "Menu",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
+        "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+       }
+      ]
+     }
+    ],
+    "StateGroups": [
+     {
+      "Id": "3656907969",
+      "Name": "InGameState",
+      "ObjectPath": "\\States\\Default Work Unit\\InGameState",
+      "GUID": "{B7A86572-EA58-45A1-8113-4989AF9021FC}",
+      "States": [
+       {
+        "Id": "45212147",
+        "Name": "CutsceneDancing",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneDancing",
+        "GUID": "{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}"
+       },
+       {
+        "Id": "670611050",
+        "Name": "Neutral",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Neutral",
+        "GUID": "{D884ED76-D31E-43F6-88DC-9CA0B4259928}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\None",
+        "GUID": "{FEA45458-43E4-455C-A06A-CE5289FA8CE7}"
+       },
+       {
+        "Id": "816373421",
+        "Name": "Caught",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Caught",
+        "GUID": "{FE98E702-4831-4869-A5B4-AF16712F1C8A}"
+       },
+       {
+        "Id": "904410173",
+        "Name": "CutsceneVictory",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneVictory",
+        "GUID": "{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}"
+       },
+       {
+        "Id": "1125500713",
+        "Name": "Intro",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Intro",
+        "GUID": "{B34A514D-87F5-481F-9908-3F72CA63B416}"
+       },
+       {
+        "Id": "1223416582",
+        "Name": "CutsceneKilled",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneKilled",
+        "GUID": "{035A9711-7B98-43F2-8CA0-9A59F51A746E}"
+       },
+       {
+        "Id": "2607556080",
+        "Name": "Menu",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
+        "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+       },
+       {
+        "Id": "3214304800",
+        "Name": "Spotted",
+        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Spotted",
+        "GUID": "{65874624-7D72-4942-9C28-16BFEC28641D}"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "FileHash": "{3A61E474-04CF-8D22-973E-EC32634CF3D2}"
+ }
+}

@@ -69,6 +69,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Ammo" ID="{0484E6CE-776C-4FA3-8359-8235E273DA73}">
+					<ChildrenList>
+						<Action Name="" ID="{92951B03-A764-4A8E-AC65-7496396067D8}" ShortID="10430724">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="pickup_ammo" ID="{25E66708-DD3F-45E8-9240-4E07E89F567E}" WorkUnitID="{195AF2D6-58E0-4232-9123-F98472C688B7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

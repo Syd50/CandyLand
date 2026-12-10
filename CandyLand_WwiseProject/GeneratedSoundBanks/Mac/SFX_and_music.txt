@@ -1,0 +1,33 @@
+Event	ID	Name			Wwise Object Path	Notes
+	45212147	CutsceneDancing			\Default Work Unit\CutsceneDancing	
+	74074850	Bump_Impact			\SoundDesignWorkUnit\Miscellaneous\Bump_Impact	
+	904410173	CutsceneVictory			\Default Work Unit\CutsceneVictory	
+	1223416582	CutsceneKilled			\Default Work Unit\CutsceneKilled	
+	3554434311	Ammo			\Nats_Test_Events\Ammo	
+	3604647259	MainMenu			\Default Work Unit\MainMenu	
+
+State Group	ID	Name			Wwise Object Path	Notes
+	3656907969	InGameState			\Default Work Unit\InGameState	
+
+State	ID	Name	State Group			Notes
+	45212147	CutsceneDancing	InGameState			
+	670611050	Neutral	InGameState			
+	748895195	None	InGameState			
+	816373421	Caught	InGameState			
+	904410173	CutsceneVictory	InGameState			
+	1125500713	Intro	InGameState			
+	1223416582	CutsceneKilled	InGameState			
+	2607556080	Menu	InGameState			
+	3214304800	Spotted	InGameState			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	57761532	shelf_bump_7	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\47\{47ECC673-C971-67F7-9297-527574B603D2}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_7		464068
+	61072273	shelf_bump_5	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\15\{15749A6F-8CD9-BFB3-B828-B6DEF1A05708}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_5		678524
+	113148025	shelf_bump_4	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\11\{110DE8E0-B383-FBB5-7100-5B614D04C806}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_4		304516
+	172280483	shelf_bump_3	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\6A\{6AB95FC2-DA70-F86B-2E7C-33427CCCA132}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_3		527284
+	363922963	shelf_bump_6	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\58\{58333A9D-0019-933B-A058-4EBCCC5DA2DC}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_6		557380
+	553863419	shelf_bump_2	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\DD\{DDAB5A86-A0E8-226A-D7F3-92DAAFEF5DB1}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_2		275000
+	922085900	shelf_bump_1	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\01\{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_1		569104
+	983664643	MenuTrack_V3	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\60\{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem		\Interactive Music Hierarchy\Default Work Unit\MenuMusic\MenuMusic\MenuTrack_V3\MenuTrack_V3		18432160
+	1044498631	pickup_ammo	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\8C\{8CABE360-9704-A230-D130-44BA7FAD2C8B}.wem		\Actor-Mixer Hierarchy\SoundDesign\Gun_FX\pickup_ammo		212488
+
