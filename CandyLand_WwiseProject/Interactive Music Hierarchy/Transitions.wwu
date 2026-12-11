@@ -6,6 +6,11 @@
 				<MusicSegment Name="Transition_Speed" ID="{E1EF4E93-C427-4E33-886E-824B5B7C73EF}" ShortID="643763478">
 					<PropertyList>
 						<Property Name="EndPosition" Type="Real64" Value="8000.00000000001"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
