@@ -19,7 +19,7 @@
 						<Action Name="" ID="{7AB0AFB0-FA99-4A3E-BC6E-8BD6621D5F55}" ShortID="1017483312">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Toy_throw_squeak" ID="{D0D31B23-FFBF-4C09-8BD6-FA51D391C329}" WorkUnitID="{9E1F6C88-7A9E-4A16-9844-725F28EB3EE7}"/>
+									<ObjectRef Name="Toy_Throw" ID="{50CD8A77-C1E2-4D77-BCEC-BCC88B5A7424}" WorkUnitID="{58B2E338-6CBC-42ED-8DF9-478ED17E205E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -75,6 +75,50 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="pickup_ammo" ID="{25E66708-DD3F-45E8-9240-4E07E89F567E}" WorkUnitID="{195AF2D6-58E0-4232-9123-F98472C688B7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_hit" ID="{7F0D1DF0-02F9-481A-B8F1-788489A5AC93}">
+					<ChildrenList>
+						<Action Name="" ID="{E8FA06F4-1F45-42A7-A928-5D5DE2DD66B0}" ShortID="281297448">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Toy_Throw_4" ID="{627A7B95-8AFC-42BA-B662-5E5999B768B7}" WorkUnitID="{58B2E338-6CBC-42ED-8DF9-478ED17E205E}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Boy_before_gun" ID="{17C820CF-4963-48B7-A91B-1431DF7627FE}">
+					<ChildrenList>
+						<Action Name="" ID="{4E0D1B10-7347-4244-9FC4-CB83CB9D7CA9}" ShortID="275458487">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Boy_DX_F_1" ID="{F33811C4-51A3-4506-839A-F38DC972950D}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Gets_gun" ID="{579AD41E-3AB5-48D3-AD3B-04D0D4025373}">
+					<ChildrenList>
+						<Action Name="" ID="{ACA40E28-A150-4AA8-84D1-1E0A1E25A4B8}" ShortID="1036109972">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Boy_DX_J_2" ID="{13B173D4-A2F9-44DD-8F27-803DFBE0C64B}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="shooting_dialogue" ID="{D3774E05-01EC-456A-9ECE-1EA6C59752F0}">
+					<ChildrenList>
+						<Action Name="" ID="{1DC1CC15-E7E1-4665-8D7A-FD9D864CBF14}" ShortID="561551562">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="K" ID="{28FE9D29-B35A-42F4-B4E6-0BE0FAB3E926}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

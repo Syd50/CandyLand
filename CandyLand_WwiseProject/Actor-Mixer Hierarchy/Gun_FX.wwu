@@ -26,6 +26,13 @@
 					</ActiveSourceList>
 				</Sound>
 				<Sound Name="pickup_ammo" ID="{25E66708-DD3F-45E8-9240-4E07E89F567E}" ShortID="1032989602">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>6</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>

@@ -10,11 +10,27 @@
     "Type": "User",
     "GUID": "{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}",
     "Language": "SFX",
-    "Hash": "{ABC5AF01-DD19-8112-F7C6-75C6C8B49EBE}",
+    "Hash": "{771FEC29-F9E2-8322-C062-0A19A3A60926}",
     "ObjectPath": "\\SoundBanks\\Natalia\\SFX_and_music",
     "ShortName": "SFX_and_music",
     "Path": "SFX_and_music.bnk",
     "Media": [
+     {
+      "Id": "1350107",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_K_5.wav",
+      "CachePath": "AD/{AD63012E-62EF-0863-9CFE-F1B84DE85DD3}.wem"
+     },
+     {
+      "Id": "40411592",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_K_4.wav",
+      "CachePath": "56/{56B0607E-A643-0971-73D6-8BBF93B816D2}.wem"
+     },
      {
       "Id": "57761532",
       "Language": "SFX",
@@ -40,12 +56,44 @@
       "CachePath": "11/{110DE8E0-B383-FBB5-7100-5B614D04C806}.wem"
      },
      {
+      "Id": "138956517",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Toy_Throw_3.wav",
+      "CachePath": "D5/{D5E1A70B-EEBA-82CD-D50B-7F2532A0F1B1}.wem"
+     },
+     {
+      "Id": "150239116",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_K_2.wav",
+      "CachePath": "39/{39A56080-3F8B-FF0A-AFE7-3FBB945D048A}.wem"
+     },
+     {
+      "Id": "158381344",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_F_1.wav",
+      "CachePath": "C3/{C3FD411A-008B-9BA6-C5FE-4CB946DD1C62}.wem"
+     },
+     {
       "Id": "172280483",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "shelf_bump_3.wav",
       "CachePath": "6A/{6AB95FC2-DA70-F86B-2E7C-33427CCCA132}.wem"
+     },
+     {
+      "Id": "272156027",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Toy_Throw_2.wav",
+      "CachePath": "45/{45854DAA-3CB7-C7DA-D7A1-2202B065FF4D}.wem"
      },
      {
       "Id": "363922963",
@@ -64,6 +112,38 @@
       "CachePath": "DD/{DDAB5A86-A0E8-226A-D7F3-92DAAFEF5DB1}.wem"
      },
      {
+      "Id": "569029878",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Toy_Throw_4.wav",
+      "CachePath": "4E/{4EE9EA7F-A2C6-3679-22E3-B78FA9EE4D3D}.wem"
+     },
+     {
+      "Id": "712940616",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Toy_Throw_1.wav",
+      "CachePath": "ED/{EDB8B9D0-1A72-3120-5F19-2436642B6F12}.wem"
+     },
+     {
+      "Id": "828894973",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Toy_Throw_5.wav",
+      "CachePath": "FD/{FD9DC3B5-877B-0C87-69F2-19E312430049}.wem"
+     },
+     {
+      "Id": "918277176",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_K_1.wav",
+      "CachePath": "4A/{4A7DFD1B-AFA6-7FBC-AF03-759C665EFEAD}.wem"
+     },
+     {
       "Id": "922085900",
       "Language": "SFX",
       "Streaming": "false",
@@ -72,12 +152,36 @@
       "CachePath": "01/{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem"
      },
      {
+      "Id": "935956988",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_K_6.wav",
+      "CachePath": "1B/{1B642E94-513B-4216-0CC2-8628EB707343}.wem"
+     },
+     {
       "Id": "983664643",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "MenuTrack_V3.wav",
       "CachePath": "60/{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem"
+     },
+     {
+      "Id": "986532096",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_K_3.wav",
+      "CachePath": "56/{561EBD8E-F135-E374-595C-144175A135E8}.wem"
+     },
+     {
+      "Id": "1037894124",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_K_7.wav",
+      "CachePath": "DC/{DCB98DB2-F971-30D6-E13A-28BD1BB3BDE9}.wem"
      },
      {
       "Id": "1044498631",
@@ -100,6 +204,20 @@
       "MediaRefs": [
        {
         "Id": "1044498631"
+       }
+      ]
+     },
+     {
+      "Id": "2668646846",
+      "Name": "Boy_before_gun",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Boy_before_gun",
+      "GUID": "{17C820CF-4963-48B7-A91B-1431DF7627FE}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.44",
+      "DurationMax": "2.44",
+      "MediaRefs": [
+       {
+        "Id": "158381344"
        }
       ]
      },
@@ -190,6 +308,20 @@
       ]
      },
      {
+      "Id": "1010055213",
+      "Name": "Enemy_hit",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Enemy_hit",
+      "GUID": "{7F0D1DF0-02F9-481A-B8F1-788489A5AC93}",
+      "DurationType": "OneShot",
+      "DurationMin": "1.04",
+      "DurationMax": "1.04",
+      "MediaRefs": [
+       {
+        "Id": "569029878"
+       }
+      ]
+     },
+     {
       "Id": "336971538",
       "Name": "Fire_Gun",
       "ObjectPath": "\\Events\\SoundDesignWorkUnit\\Attacks\\Fire_Gun",
@@ -227,6 +359,64 @@
         "Name": "Menu",
         "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
         "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+       }
+      ]
+     },
+     {
+      "Id": "3411607571",
+      "Name": "shooting_dialogue",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\shooting_dialogue",
+      "GUID": "{D3774E05-01EC-456A-9ECE-1EA6C59752F0}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.5618542",
+      "DurationMax": "1.48",
+      "MediaRefs": [
+       {
+        "Id": "1350107"
+       },
+       {
+        "Id": "40411592"
+       },
+       {
+        "Id": "150239116"
+       },
+       {
+        "Id": "918277176"
+       },
+       {
+        "Id": "935956988"
+       },
+       {
+        "Id": "986532096"
+       },
+       {
+        "Id": "1037894124"
+       }
+      ]
+     },
+     {
+      "Id": "1612733969",
+      "Name": "ToyThrow",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\ToyThrow",
+      "GUID": "{BE92A82A-183C-4917-A342-E221794FDD89}",
+      "DurationType": "OneShot",
+      "DurationMin": "0.92",
+      "DurationMax": "1.32",
+      "MediaRefs": [
+       {
+        "Id": "138956517"
+       },
+       {
+        "Id": "272156027"
+       },
+       {
+        "Id": "569029878"
+       },
+       {
+        "Id": "712940616"
+       },
+       {
+        "Id": "828894973"
        }
       ]
      }
@@ -297,6 +487,6 @@
     ]
    }
   ],
-  "FileHash": "{0CC60E28-EE51-2D98-1107-F878948BF47A}"
+  "FileHash": "{BF822544-77E5-84B1-BD05-37BE6993F515}"
  }
 }
