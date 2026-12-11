@@ -19,7 +19,7 @@
 						<Action Name="" ID="{7AB0AFB0-FA99-4A3E-BC6E-8BD6621D5F55}" ShortID="1017483312">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Toy_throw_squeak" ID="{D0D31B23-FFBF-4C09-8BD6-FA51D391C329}" WorkUnitID="{9E1F6C88-7A9E-4A16-9844-725F28EB3EE7}"/>
+									<ObjectRef Name="Toy_Throw" ID="{50CD8A77-C1E2-4D77-BCEC-BCC88B5A7424}" WorkUnitID="{58B2E338-6CBC-42ED-8DF9-478ED17E205E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -75,6 +75,17 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="pickup_ammo" ID="{25E66708-DD3F-45E8-9240-4E07E89F567E}" WorkUnitID="{195AF2D6-58E0-4232-9123-F98472C688B7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_hit" ID="{7F0D1DF0-02F9-481A-B8F1-788489A5AC93}">
+					<ChildrenList>
+						<Action Name="" ID="{E8FA06F4-1F45-42A7-A928-5D5DE2DD66B0}" ShortID="281297448">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Toy_Throw_4" ID="{627A7B95-8AFC-42BA-B662-5E5999B768B7}" WorkUnitID="{58B2E338-6CBC-42ED-8DF9-478ED17E205E}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
