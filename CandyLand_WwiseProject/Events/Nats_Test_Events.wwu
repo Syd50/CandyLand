@@ -91,6 +91,39 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Boy_before_gun" ID="{17C820CF-4963-48B7-A91B-1431DF7627FE}">
+					<ChildrenList>
+						<Action Name="" ID="{4E0D1B10-7347-4244-9FC4-CB83CB9D7CA9}" ShortID="275458487">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Boy_DX_F_1" ID="{F33811C4-51A3-4506-839A-F38DC972950D}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Gets_gun" ID="{579AD41E-3AB5-48D3-AD3B-04D0D4025373}">
+					<ChildrenList>
+						<Action Name="" ID="{ACA40E28-A150-4AA8-84D1-1E0A1E25A4B8}" ShortID="1036109972">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Boy_DX_J_2" ID="{13B173D4-A2F9-44DD-8F27-803DFBE0C64B}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="shooting_dialogue" ID="{D3774E05-01EC-456A-9ECE-1EA6C59752F0}">
+					<ChildrenList>
+						<Action Name="" ID="{1DC1CC15-E7E1-4665-8D7A-FD9D864CBF14}" ShortID="561551562">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="K" ID="{28FE9D29-B35A-42F4-B4E6-0BE0FAB3E926}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
