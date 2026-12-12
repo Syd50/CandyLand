@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}",
     "Language": "SFX",
-    "Hash": "{BA28FB7C-04E3-CDFD-2023-69CCB6D49146}",
+    "Hash": "{F67A69F8-DD19-BA28-B294-B97D0421939C}",
     "ObjectPath": "\\SoundBanks\\Natalia\\SFX_and_music",
     "ShortName": "SFX_and_music",
     "Path": "SFX_and_music.bnk",
@@ -22,6 +22,14 @@
       "Location": "Memory",
       "ShortName": "A\\Enemy_DX_1_4.wav",
       "CachePath": "43/{439D53E1-74DA-9A2F-9748-2B32A2B02181}.wem"
+     },
+     {
+      "Id": "11469363",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_G_1.wav",
+      "CachePath": "A9/{A95A371E-757C-0475-D7A9-F18B2239283D}.wem"
      },
      {
       "Id": "57761532",
@@ -54,6 +62,14 @@
       "Location": "Memory",
       "ShortName": "shelf_bump_4.wav",
       "CachePath": "11/{110DE8E0-B383-FBB5-7100-5B614D04C806}.wem"
+     },
+     {
+      "Id": "132643135",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_H_-AhFuck_3.wav",
+      "CachePath": "88/{88E66197-8326-9E1D-779B-958F843B73AB}.wem"
      },
      {
       "Id": "138956517",
@@ -144,6 +160,14 @@
       "CachePath": "C0/{C05A442D-F48D-DE50-01A1-D6BE5B7CBD0C}.wem"
      },
      {
+      "Id": "444059392",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_H_1.wav",
+      "CachePath": "E3/{E3DD57B0-22DB-95AD-AF96-2106B5B9C438}.wem"
+     },
+     {
       "Id": "460707087",
       "Language": "SFX",
       "Streaming": "false",
@@ -192,12 +216,12 @@
       "CachePath": "ED/{EDB8B9D0-1A72-3120-5F19-2436642B6F12}.wem"
      },
      {
-      "Id": "759227141",
+      "Id": "778207282",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
-      "ShortName": "M\\Enemy_DX_M_1.wav",
-      "CachePath": "AD/{ADD9EB46-7AEC-A6D9-742F-9F81AE3237B5}.wem"
+      "ShortName": "Boy_DX_H_2.wav",
+      "CachePath": "45/{45D9E1C8-F7B2-2197-4A00-39374380B531}.wem"
      },
      {
       "Id": "828894973",
@@ -214,6 +238,14 @@
       "Location": "Memory",
       "ShortName": "A\\Enemy_DX_1_2.wav",
       "CachePath": "9F/{9F917211-769C-2A22-D442-DA95BF6291F7}.wem"
+     },
+     {
+      "Id": "865718095",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_H_-AhFuck_2.wav",
+      "CachePath": "51/{51B4A4D0-7ACA-ACC8-3365-32EAEB2500CC}.wem"
      },
      {
       "Id": "898848541",
@@ -256,6 +288,22 @@
       "CachePath": "60/{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem"
      },
      {
+      "Id": "988308806",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_H_-AhFuck_1.wav",
+      "CachePath": "01/{017B6045-290F-5CD9-BB64-02ECC981698A}.wem"
+     },
+     {
+      "Id": "1009664214",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boy_DX_G_2.wav",
+      "CachePath": "0B/{0B8448BC-65C1-C41F-2FA5-0BDED5FB818A}.wem"
+     },
+     {
       "Id": "1044498631",
       "Language": "SFX",
       "Streaming": "false",
@@ -276,6 +324,49 @@
       "MediaRefs": [
        {
         "Id": "1044498631"
+       }
+      ]
+     },
+     {
+      "Id": "2668646846",
+      "Name": "Boy_before_gun",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Boy_before_gun",
+      "GUID": "{17C820CF-4963-48B7-A91B-1431DF7627FE}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.44",
+      "DurationMax": "5.72",
+      "MediaRefs": [
+       {
+        "Id": "132643135"
+       },
+       {
+        "Id": "444059392"
+       },
+       {
+        "Id": "778207282"
+       },
+       {
+        "Id": "865718095"
+       },
+       {
+        "Id": "988308806"
+       }
+      ]
+     },
+     {
+      "Id": "3597426675",
+      "Name": "Boy_with_gun",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Boy_with_gun",
+      "GUID": "{67529EEC-F0DC-4873-94B0-CACEB1A80B4A}",
+      "DurationType": "OneShot",
+      "DurationMin": "4.8",
+      "DurationMax": "5.2",
+      "MediaRefs": [
+       {
+        "Id": "11469363"
+       },
+       {
+        "Id": "1009664214"
        }
       ]
      },
@@ -429,7 +520,7 @@
       "GUID": "{E6ACF45C-8697-4D9D-AEA6-C43B58EBFAF9}",
       "DurationType": "OneShot",
       "DurationMin": "2.84",
-      "DurationMax": "52.16",
+      "DurationMax": "10.68",
       "MediaRefs": [
        {
         "Id": "431810823"
@@ -439,9 +530,6 @@
        },
        {
         "Id": "530771692"
-       },
-       {
-        "Id": "759227141"
        },
        {
         "Id": "898848541"
@@ -619,6 +707,6 @@
     ]
    }
   ],
-  "FileHash": "{F9CA85CF-AC3F-7D69-7B56-DEE194187BA4}"
+  "FileHash": "{09908882-595F-2BB0-68B7-B308064F2F0D}"
  }
 }

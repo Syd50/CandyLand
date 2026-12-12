@@ -10,6 +10,8 @@
 						<ObjectRef Name="Enemy_hit_dx" ID="{16FE74C6-7638-4679-AC46-9F868CDA8A41}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="CutsceneKilled" ID="{293E3F7E-F677-4680-A0F2-E6C758C64945}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Enemy_hit" ID="{7F0D1DF0-02F9-481A-B8F1-788489A5AC93}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Boy_with_gun" ID="{67529EEC-F0DC-4873-94B0-CACEB1A80B4A}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Boy_before_gun" ID="{17C820CF-4963-48B7-A91B-1431DF7627FE}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="ToyThrow" ID="{BE92A82A-183C-4917-A342-E221794FDD89}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="CutsceneDancing" ID="{5347D6D7-E6EA-49AC-BAF2-33F3B67D4491}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="MainMenu" ID="{E178C4DE-CDB2-4A88-B568-7D811C26A6E0}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>

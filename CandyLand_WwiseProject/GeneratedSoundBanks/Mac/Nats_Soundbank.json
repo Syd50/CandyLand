@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{C38242CF-2B86-4BE5-8688-3F4290291A2B}",
     "Language": "SFX",
-    "Hash": "{E5D6A4B4-FCB1-AC3D-0EFD-297793B78226}",
+    "Hash": "{20F596DC-0C28-1938-2754-BCE5739E78DC}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Nats_Soundbank",
     "ShortName": "Nats_Soundbank",
     "Path": "Nats_Soundbank.bnk",
@@ -194,6 +194,6 @@
     ]
    }
   ],
-  "FileHash": "{8605E7A4-5B73-5C14-13D3-541B0C8B25BF}"
+  "FileHash": "{54BCFE12-EDCD-0143-F0DE-84739037465D}"
  }
 }

@@ -96,7 +96,7 @@
 						<Action Name="" ID="{4E0D1B10-7347-4244-9FC4-CB83CB9D7CA9}" ShortID="275458487">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Boy_DX_F_1" ID="{F33811C4-51A3-4506-839A-F38DC972950D}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
+									<ObjectRef Name="H" ID="{1ACC1F06-2CDD-4529-90E0-0F03DC3CB177}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -174,6 +174,17 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="L" ID="{D29855EE-7EB8-4A93-9CB2-51E4BA25868C}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Boy_with_gun" ID="{67529EEC-F0DC-4873-94B0-CACEB1A80B4A}">
+					<ChildrenList>
+						<Action Name="" ID="{D9B17D99-9807-4A19-B4A0-C89BECC5C0D0}" ShortID="464051604">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="G" ID="{40081B92-5E37-4755-ADB0-8C19FEF1AB80}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
