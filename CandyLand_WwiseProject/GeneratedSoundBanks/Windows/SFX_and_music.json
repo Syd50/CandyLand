@@ -10,27 +10,11 @@
     "Type": "User",
     "GUID": "{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}",
     "Language": "SFX",
-    "Hash": "{771FEC29-F9E2-8322-C062-0A19A3A60926}",
+    "Hash": "{618A27B9-9F6E-5BAF-9AD3-2C35C74C59B4}",
     "ObjectPath": "\\SoundBanks\\Natalia\\SFX_and_music",
     "ShortName": "SFX_and_music",
     "Path": "SFX_and_music.bnk",
     "Media": [
-     {
-      "Id": "1350107",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boy_DX_K_5.wav",
-      "CachePath": "AD/{AD63012E-62EF-0863-9CFE-F1B84DE85DD3}.wem"
-     },
-     {
-      "Id": "40411592",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boy_DX_K_4.wav",
-      "CachePath": "56/{56B0607E-A643-0971-73D6-8BBF93B816D2}.wem"
-     },
      {
       "Id": "57761532",
       "Language": "SFX",
@@ -62,22 +46,6 @@
       "Location": "Memory",
       "ShortName": "Toy_Throw_3.wav",
       "CachePath": "D5/{D5E1A70B-EEBA-82CD-D50B-7F2532A0F1B1}.wem"
-     },
-     {
-      "Id": "150239116",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boy_DX_K_2.wav",
-      "CachePath": "39/{39A56080-3F8B-FF0A-AFE7-3FBB945D048A}.wem"
-     },
-     {
-      "Id": "158381344",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boy_DX_F_1.wav",
-      "CachePath": "C3/{C3FD411A-008B-9BA6-C5FE-4CB946DD1C62}.wem"
      },
      {
       "Id": "172280483",
@@ -136,14 +104,6 @@
       "CachePath": "FD/{FD9DC3B5-877B-0C87-69F2-19E312430049}.wem"
      },
      {
-      "Id": "918277176",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boy_DX_K_1.wav",
-      "CachePath": "4A/{4A7DFD1B-AFA6-7FBC-AF03-759C665EFEAD}.wem"
-     },
-     {
       "Id": "922085900",
       "Language": "SFX",
       "Streaming": "false",
@@ -152,36 +112,12 @@
       "CachePath": "01/{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem"
      },
      {
-      "Id": "935956988",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boy_DX_K_6.wav",
-      "CachePath": "1B/{1B642E94-513B-4216-0CC2-8628EB707343}.wem"
-     },
-     {
       "Id": "983664643",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "MenuTrack_V3.wav",
       "CachePath": "60/{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem"
-     },
-     {
-      "Id": "986532096",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boy_DX_K_3.wav",
-      "CachePath": "56/{561EBD8E-F135-E374-595C-144175A135E8}.wem"
-     },
-     {
-      "Id": "1037894124",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boy_DX_K_7.wav",
-      "CachePath": "DC/{DCB98DB2-F971-30D6-E13A-28BD1BB3BDE9}.wem"
      },
      {
       "Id": "1044498631",
@@ -204,20 +140,6 @@
       "MediaRefs": [
        {
         "Id": "1044498631"
-       }
-      ]
-     },
-     {
-      "Id": "2668646846",
-      "Name": "Boy_before_gun",
-      "ObjectPath": "\\Events\\Nats_Test_Events\\Boy_before_gun",
-      "GUID": "{17C820CF-4963-48B7-A91B-1431DF7627FE}",
-      "DurationType": "OneShot",
-      "DurationMin": "2.44",
-      "DurationMax": "2.44",
-      "MediaRefs": [
-       {
-        "Id": "158381344"
        }
       ]
      },
@@ -363,38 +285,6 @@
       ]
      },
      {
-      "Id": "3411607571",
-      "Name": "shooting_dialogue",
-      "ObjectPath": "\\Events\\Nats_Test_Events\\shooting_dialogue",
-      "GUID": "{D3774E05-01EC-456A-9ECE-1EA6C59752F0}",
-      "DurationType": "OneShot",
-      "DurationMin": "0.5618542",
-      "DurationMax": "1.48",
-      "MediaRefs": [
-       {
-        "Id": "1350107"
-       },
-       {
-        "Id": "40411592"
-       },
-       {
-        "Id": "150239116"
-       },
-       {
-        "Id": "918277176"
-       },
-       {
-        "Id": "935956988"
-       },
-       {
-        "Id": "986532096"
-       },
-       {
-        "Id": "1037894124"
-       }
-      ]
-     },
-     {
       "Id": "1612733969",
       "Name": "ToyThrow",
       "ObjectPath": "\\Events\\Nats_Test_Events\\ToyThrow",
@@ -487,6 +377,6 @@
     ]
    }
   ],
-  "FileHash": "{BF822544-77E5-84B1-BD05-37BE6993F515}"
+  "FileHash": "{78942EFD-7FE8-9B21-018D-515ED4CCD541}"
  }
 }
