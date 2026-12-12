@@ -5,7 +5,9 @@
 			<ChildrenList>
 				<SoundBank Name="SFX_and_music" ID="{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}">
 					<ObjectInclusionList>
+						<ObjectRef Name="Enemy_DX_got_away" ID="{CB00338A-0B7C-44FB-8B4F-50A7DF0379D6}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="CutsceneVictory" ID="{847D3342-E61A-455C-BD2E-9D7143AD5FE1}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Enemy_hit_dx" ID="{16FE74C6-7638-4679-AC46-9F868CDA8A41}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="CutsceneKilled" ID="{293E3F7E-F677-4680-A0F2-E6C758C64945}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Enemy_hit" ID="{7F0D1DF0-02F9-481A-B8F1-788489A5AC93}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="ToyThrow" ID="{BE92A82A-183C-4917-A342-E221794FDD89}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
@@ -13,6 +15,8 @@
 						<ObjectRef Name="MainMenu" ID="{E178C4DE-CDB2-4A88-B568-7D811C26A6E0}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Fire_Gun" ID="{43873887-9B06-4AB3-93BB-1879054E70FF}" WorkUnitID="{683958C3-EBC9-4D72-878A-EF23F550EA4C}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Button" ID="{B39758E8-0463-4B0D-BD32-80EF706E62AF}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Enemy_DX_Caught" ID="{1AEAEFBC-8E87-4C97-B247-AEA088A11F4F}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Enemy_DX_Patrol" ID="{E6ACF45C-8697-4D9D-AEA6-C43B58EBFAF9}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Bump_Impact" ID="{A2F19A65-9E44-4F0F-8586-E57076EE394E}" WorkUnitID="{DD0DD3E2-EECE-41B7-A505-BBD226EEB565}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Ammo" ID="{0484E6CE-776C-4FA3-8359-8235E273DA73}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>

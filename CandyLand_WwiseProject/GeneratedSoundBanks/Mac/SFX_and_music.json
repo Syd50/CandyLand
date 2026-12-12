@@ -10,11 +10,19 @@
     "Type": "User",
     "GUID": "{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}",
     "Language": "SFX",
-    "Hash": "{2617CBCC-FF8C-2D9B-EC56-B0710A3359E0}",
+    "Hash": "{BA28FB7C-04E3-CDFD-2023-69CCB6D49146}",
     "ObjectPath": "\\SoundBanks\\Natalia\\SFX_and_music",
     "ShortName": "SFX_and_music",
     "Path": "SFX_and_music.bnk",
     "Media": [
+     {
+      "Id": "9164984",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "A\\Enemy_DX_1_4.wav",
+      "CachePath": "43/{439D53E1-74DA-9A2F-9748-2B32A2B02181}.wem"
+     },
      {
       "Id": "57761532",
       "Language": "SFX",
@@ -30,6 +38,14 @@
       "Location": "Memory",
       "ShortName": "shelf_bump_5.wav",
       "CachePath": "15/{15749A6F-8CD9-BFB3-B828-B6DEF1A05708}.wem"
+     },
+     {
+      "Id": "78169845",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "I\\Enemy_DX_I_3.wav",
+      "CachePath": "07/{0775B7BD-F87A-C62E-24C3-B134DEC2E555}.wem"
      },
      {
       "Id": "113148025",
@@ -56,6 +72,22 @@
       "CachePath": "6A/{6AB95FC2-DA70-F86B-2E7C-33427CCCA132}.wem"
      },
      {
+      "Id": "174684685",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "L\\Enemy_DX_L_1.wav",
+      "CachePath": "6A/{6ACA67E1-6484-C305-554A-CFE410159FC9}.wem"
+     },
+     {
+      "Id": "269204854",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "I\\Enemy_DX_I_2.wav",
+      "CachePath": "0A/{0A177304-DF50-CE40-5DF3-41B38C6729C9}.wem"
+     },
+     {
       "Id": "272156027",
       "Language": "SFX",
       "Streaming": "false",
@@ -64,12 +96,76 @@
       "CachePath": "45/{45854DAA-3CB7-C7DA-D7A1-2202B065FF4D}.wem"
      },
      {
+      "Id": "322883594",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "L\\Enemy_DX_L_OH_1.wav",
+      "CachePath": "EB/{EB7CFF0F-4DFB-4971-D42D-8D6C752EE101}.wem"
+     },
+     {
+      "Id": "343432350",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "L\\Enemy_DX_L_2.wav",
+      "CachePath": "E1/{E17F50D5-04C2-5B48-3D0C-04BD67F03F1D}.wem"
+     },
+     {
       "Id": "363922963",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "shelf_bump_6.wav",
       "CachePath": "58/{58333A9D-0019-933B-A058-4EBCCC5DA2DC}.wem"
+     },
+     {
+      "Id": "379514369",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "I\\Enemy_DX_I_1.wav",
+      "CachePath": "9D/{9D257282-03AF-05B2-4121-DD80CB7EAF71}.wem"
+     },
+     {
+      "Id": "422050488",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "L\\Enemy_DX_L_OH_2.wav",
+      "CachePath": "2F/{2FAD0172-AC9F-4D5F-EA74-B3872B61E027}.wem"
+     },
+     {
+      "Id": "431810823",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "K\\Enemy_DX_K_1.wav",
+      "CachePath": "C0/{C05A442D-F48D-DE50-01A1-D6BE5B7CBD0C}.wem"
+     },
+     {
+      "Id": "460707087",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "G\\Enemy_DX_G_1.wav",
+      "CachePath": "FE/{FEB6AA1B-C555-0B8E-F294-A9C6947A8995}.wem"
+     },
+     {
+      "Id": "506413630",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "A\\Enemy_DX_1_1.wav",
+      "CachePath": "8B/{8B74C2D2-93BE-91F1-F359-3C65335B8B6D}.wem"
+     },
+     {
+      "Id": "530771692",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "F\\Enemy_DX_F_1.wav",
+      "CachePath": "15/{15BA01AD-71D2-553E-CCA5-EBBABA958D35}.wem"
      },
      {
       "Id": "553863419",
@@ -96,12 +192,44 @@
       "CachePath": "ED/{EDB8B9D0-1A72-3120-5F19-2436642B6F12}.wem"
      },
      {
+      "Id": "759227141",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "M\\Enemy_DX_M_1.wav",
+      "CachePath": "AD/{ADD9EB46-7AEC-A6D9-742F-9F81AE3237B5}.wem"
+     },
+     {
       "Id": "828894973",
       "Language": "SFX",
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Toy_Throw_5.wav",
       "CachePath": "FD/{FD9DC3B5-877B-0C87-69F2-19E312430049}.wem"
+     },
+     {
+      "Id": "833387811",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "A\\Enemy_DX_1_2.wav",
+      "CachePath": "9F/{9F917211-769C-2A22-D442-DA95BF6291F7}.wem"
+     },
+     {
+      "Id": "898848541",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "F\\Enemy_DX_F_2.wav",
+      "CachePath": "7C/{7C9697FE-7247-AA8E-D74C-FA3C552C428B}.wem"
+     },
+     {
+      "Id": "906277889",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "A\\Enemy_DX_1_3.wav",
+      "CachePath": "CF/{CF8FA99A-5C3A-3A41-66D1-8B837BBB3B99}.wem"
      },
      {
       "Id": "922085900",
@@ -252,6 +380,75 @@
       ]
      },
      {
+      "Id": "3701257741",
+      "Name": "Enemy_DX_Caught",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Enemy_DX_Caught",
+      "GUID": "{1AEAEFBC-8E87-4C97-B247-AEA088A11F4F}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.04",
+      "DurationMax": "4.76",
+      "MediaRefs": [
+       {
+        "Id": "78169845"
+       },
+       {
+        "Id": "269204854"
+       },
+       {
+        "Id": "379514369"
+       }
+      ]
+     },
+     {
+      "Id": "2095235826",
+      "Name": "Enemy_DX_got_away",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Enemy_DX_got_away",
+      "GUID": "{CB00338A-0B7C-44FB-8B4F-50A7DF0379D6}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.28",
+      "DurationMax": "5.9752917",
+      "MediaRefs": [
+       {
+        "Id": "174684685"
+       },
+       {
+        "Id": "322883594"
+       },
+       {
+        "Id": "343432350"
+       },
+       {
+        "Id": "422050488"
+       }
+      ]
+     },
+     {
+      "Id": "2129261367",
+      "Name": "Enemy_DX_Patrol",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Enemy_DX_Patrol",
+      "GUID": "{E6ACF45C-8697-4D9D-AEA6-C43B58EBFAF9}",
+      "DurationType": "OneShot",
+      "DurationMin": "2.84",
+      "DurationMax": "52.16",
+      "MediaRefs": [
+       {
+        "Id": "431810823"
+       },
+       {
+        "Id": "460707087"
+       },
+       {
+        "Id": "530771692"
+       },
+       {
+        "Id": "759227141"
+       },
+       {
+        "Id": "898848541"
+       }
+      ]
+     },
+     {
       "Id": "1010055213",
       "Name": "Enemy_hit",
       "ObjectPath": "\\Events\\Nats_Test_Events\\Enemy_hit",
@@ -262,6 +459,29 @@
       "MediaRefs": [
        {
         "Id": "569029878"
+       }
+      ]
+     },
+     {
+      "Id": "775865164",
+      "Name": "Enemy_hit_dx",
+      "ObjectPath": "\\Events\\Nats_Test_Events\\Enemy_hit_dx",
+      "GUID": "{16FE74C6-7638-4679-AC46-9F868CDA8A41}",
+      "DurationType": "OneShot",
+      "DurationMin": "5.96",
+      "DurationMax": "7.21",
+      "MediaRefs": [
+       {
+        "Id": "9164984"
+       },
+       {
+        "Id": "506413630"
+       },
+       {
+        "Id": "833387811"
+       },
+       {
+        "Id": "906277889"
        }
       ]
      },
@@ -399,6 +619,6 @@
     ]
    }
   ],
-  "FileHash": "{BDB020CC-117A-997B-1AD6-76D6EA53124F}"
+  "FileHash": "{B39CC8CA-3665-12AC-1DB1-2E1B3B59C5BA}"
  }
 }

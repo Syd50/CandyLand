@@ -135,6 +135,50 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Enemy_hit_dx" ID="{16FE74C6-7638-4679-AC46-9F868CDA8A41}">
+					<ChildrenList>
+						<Action Name="" ID="{F47CA5D7-709E-4AAA-8C80-B021789AE252}" ShortID="745866459">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="A" ID="{05035651-E7C1-4398-966B-2AFC7DC7F401}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_DX_Patrol" ID="{E6ACF45C-8697-4D9D-AEA6-C43B58EBFAF9}">
+					<ChildrenList>
+						<Action Name="" ID="{C2858E8E-5E21-4C3F-A9C2-7CE124191F34}" ShortID="464384194">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="F" ID="{66BE889A-61C2-41BD-8BF4-2F24D6CBC3B7}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_DX_Caught" ID="{1AEAEFBC-8E87-4C97-B247-AEA088A11F4F}">
+					<ChildrenList>
+						<Action Name="" ID="{51C700A2-F88B-480F-9B30-7DB55EDBB587}" ShortID="896742543">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="I" ID="{DED20366-971A-493D-91F1-26DF184D2B2D}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_DX_got_away" ID="{CB00338A-0B7C-44FB-8B4F-50A7DF0379D6}">
+					<ChildrenList>
+						<Action Name="" ID="{D9135B93-7819-49B4-B51C-8C79489C7A7B}" ShortID="715070195">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="L" ID="{D29855EE-7EB8-4A93-9CB2-51E4BA25868C}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
