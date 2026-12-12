@@ -21,14 +21,14 @@ State	ID	Name	State Group			Notes
 	3214304800	Spotted	InGameState			
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
-	138956517	Toy_Throw_3	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\D5\{D5E1A70B-EEBA-82CD-D50B-7F2532A0F1B1}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_3		176736
-	272156027	Toy_Throw_2	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\45\{45854DAA-3CB7-C7DA-D7A1-2202B065FF4D}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_2		253536
-	378901704	Boy_footsteps	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\FE\{FEF86515-81D8-7DD5-8454-E691DCE94BC1}.wem		\Actor-Mixer Hierarchy\Nats_test\Boy_footsteps		58496
-	569029878	Toy_Throw_4	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\4E\{4EE9EA7F-A2C6-3679-22E3-B78FA9EE4D3D}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_4		199776
-	712940616	Toy_Throw_1	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\ED\{EDB8B9D0-1A72-3120-5F19-2436642B6F12}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_1		176736
-	828894973	Toy_Throw_5	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\FD\{FD9DC3B5-877B-0C87-69F2-19E312430049}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_5		222816
-	922085900	Shelf_bumb_v1	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\01\{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem		\Actor-Mixer Hierarchy\Nats_test\Shelf_bumb_v1		569104
-	982391602	Pickup_gun	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\70\{70838521-99EE-448E-1E1A-0A064388EBA7}.wem		\Actor-Mixer Hierarchy\Nats_test\Pickup_gun		370468
-	983664643	MenuTrack_V3	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\60\{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem		\Interactive Music Hierarchy\Default Work Unit\MenuMusic\MenuMusic\MenuTrack_V3\MenuTrack_V3		18432160
-	1039475264	Atmos	C:\Users\natalia.jarosz\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\61\{61BF4A6A-AAFE-1338-D2F2-D61CD1978058}.wem		\Actor-Mixer Hierarchy\SoundDesign\Atmos\Atmos		5744736
+	138956517	Toy_Throw_3	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\D5\{D5E1A70B-EEBA-82CD-D50B-7F2532A0F1B1}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_3		176736
+	272156027	Toy_Throw_2	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\45\{45854DAA-3CB7-C7DA-D7A1-2202B065FF4D}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_2		253536
+	378901704	Boy_footsteps	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\FE\{FEF86515-81D8-7DD5-8454-E691DCE94BC1}.wem		\Actor-Mixer Hierarchy\Nats_test\Boy_footsteps		58496
+	569029878	Toy_Throw_4	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\4E\{4EE9EA7F-A2C6-3679-22E3-B78FA9EE4D3D}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_4		199776
+	712940616	Toy_Throw_1	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\ED\{EDB8B9D0-1A72-3120-5F19-2436642B6F12}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_1		176736
+	828894973	Toy_Throw_5	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\FD\{FD9DC3B5-877B-0C87-69F2-19E312430049}.wem		\Actor-Mixer Hierarchy\SoundDesign\Attacks\Toy_Throw\Toy_Throw_5		222816
+	922085900	Shelf_bumb_v1	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\01\{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem		\Actor-Mixer Hierarchy\Nats_test\Shelf_bumb_v1		569104
+	982391602	Pickup_gun	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\70\{70838521-99EE-448E-1E1A-0A064388EBA7}.wem		\Actor-Mixer Hierarchy\Nats_test\Pickup_gun		370468
+	983664643	MenuTrack_V3	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\60\{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem		\Interactive Music Hierarchy\Default Work Unit\MenuMusic\MenuMusic\MenuTrack_V3\MenuTrack_V3		18432160
+	1039475264	Atmos	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\61\{61BF4A6A-AAFE-1338-D2F2-D61CD1978058}.wem		\Actor-Mixer Hierarchy\SoundDesign\Atmos\Atmos		5744736
 

@@ -12,6 +12,7 @@
 						<ObjectRef Name="CutsceneDancing" ID="{5347D6D7-E6EA-49AC-BAF2-33F3B67D4491}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="MainMenu" ID="{E178C4DE-CDB2-4A88-B568-7D811C26A6E0}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Fire_Gun" ID="{43873887-9B06-4AB3-93BB-1879054E70FF}" WorkUnitID="{683958C3-EBC9-4D72-878A-EF23F550EA4C}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Button" ID="{B39758E8-0463-4B0D-BD32-80EF706E62AF}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Bump_Impact" ID="{A2F19A65-9E44-4F0F-8586-E57076EE394E}" WorkUnitID="{DD0DD3E2-EECE-41B7-A505-BBD226EEB565}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="Ammo" ID="{0484E6CE-776C-4FA3-8359-8235E273DA73}" WorkUnitID="{85823FE7-5F5B-4D19-8175-73BAE7DDBC34}" Origin="Manual" Filter="7"/>
 					</ObjectInclusionList>
