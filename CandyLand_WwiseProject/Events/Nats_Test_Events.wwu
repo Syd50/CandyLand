@@ -190,6 +190,7 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Gun_fire_event" ID="{B87A097A-C83E-4B72-86E3-13DADEBE4B48}"/>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>

@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}",
     "Language": "SFX",
-    "Hash": "{80A452D4-A270-80B8-B664-B10FCD0BBB1C}",
+    "Hash": "{F60074B2-0216-87AA-93CC-CB016234CBF6}",
     "ObjectPath": "\\SoundBanks\\Natalia\\SFX_and_music",
     "ShortName": "SFX_and_music",
     "Path": "SFX_and_music.bnk",
@@ -46,6 +46,14 @@
       "Location": "Memory",
       "ShortName": "shelf_bump_5.wav",
       "CachePath": "15/{15749A6F-8CD9-BFB3-B828-B6DEF1A05708}.wem"
+     },
+     {
+      "Id": "73815501",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "fire_gun_2.wav",
+      "CachePath": "B8/{B89DF43F-6405-EC7F-5872-84FB89E5DF88}.wem"
      },
      {
       "Id": "78169845",
@@ -272,6 +280,14 @@
       "CachePath": "01/{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem"
      },
      {
+      "Id": "944928024",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "reload_gun.wav",
+      "CachePath": "0C/{0C6CD8B7-E3E6-A8A2-E95D-CEAE544436D2}.wem"
+     },
+     {
       "Id": "960457111",
       "Language": "SFX",
       "Streaming": "false",
@@ -302,6 +318,14 @@
       "Location": "Memory",
       "ShortName": "Boy_DX_G_2.wav",
       "CachePath": "0B/{0B8448BC-65C1-C41F-2FA5-0BDED5FB818A}.wem"
+     },
+     {
+      "Id": "1015466849",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "fire_gun_1.wav",
+      "CachePath": "72/{72659092-590B-4A6D-A027-405593A04526}.wem"
      },
      {
       "Id": "1044498631",
@@ -574,14 +598,21 @@
       ]
      },
      {
-      "Id": "336971538",
-      "Name": "Fire_Gun",
-      "ObjectPath": "\\Events\\SoundDesignWorkUnit\\Attacks\\Fire_Gun",
-      "GUID": "{43873887-9B06-4AB3-93BB-1879054E70FF}",
-      "MaxAttenuation": "0",
+      "Id": "2517641552",
+      "Name": "Gun_Fire",
+      "ObjectPath": "\\Events\\SoundDesignWorkUnit\\Attacks\\Gun_Fire",
+      "GUID": "{F6ABF344-7C5C-4A67-80F9-5FA1696C0F0B}",
       "DurationType": "OneShot",
       "DurationMin": "0",
-      "DurationMax": "0"
+      "DurationMax": "0.58610415",
+      "MediaRefs": [
+       {
+        "Id": "73815501"
+       },
+       {
+        "Id": "1015466849"
+       }
+      ]
      },
      {
       "Id": "3604647259",
@@ -611,6 +642,20 @@
         "Name": "Menu",
         "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Menu",
         "GUID": "{A97BE93D-DAD7-4212-B662-19BB997CAE28}"
+       }
+      ]
+     },
+     {
+      "Id": "1703174125",
+      "Name": "Reload_Gun",
+      "ObjectPath": "\\Events\\SoundDesignWorkUnit\\Miscellaneous\\Reload_Gun",
+      "GUID": "{9AE26488-B9BC-441C-BF4D-EDF4E95A6209}",
+      "DurationType": "OneShot",
+      "DurationMin": "3.1468334",
+      "DurationMax": "3.1468334",
+      "MediaRefs": [
+       {
+        "Id": "944928024"
        }
       ]
      },
@@ -707,6 +752,6 @@
     ]
    }
   ],
-  "FileHash": "{6E1B8139-E1D1-0E8D-76BB-4C227E937821}"
+  "FileHash": "{5D3DFC43-C402-5B07-E882-93EAFD39E4E0}"
  }
 }

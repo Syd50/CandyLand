@@ -1,15 +1,16 @@
 Event	ID	Name			Wwise Object Path	Notes
 	45212147	CutsceneDancing			\Default Work Unit\CutsceneDancing	
 	74074850	Bump_Impact			\SoundDesignWorkUnit\Miscellaneous\Bump_Impact	
-	336971538	Fire_Gun			\SoundDesignWorkUnit\Attacks\Fire_Gun	
 	775865164	Enemy_hit_dx			\Nats_Test_Events\Enemy_hit_dx	
 	904410173	CutsceneVictory			\Default Work Unit\CutsceneVictory	
 	977454165	Button			\Nats_Test_Events\Button	
 	1010055213	Enemy_hit			\Nats_Test_Events\Enemy_hit	
 	1223416582	CutsceneKilled			\Default Work Unit\CutsceneKilled	
 	1612733969	ToyThrow			\Nats_Test_Events\ToyThrow	
+	1703174125	Reload_Gun			\SoundDesignWorkUnit\Miscellaneous\Reload_Gun	
 	2095235826	Enemy_DX_got_away			\Nats_Test_Events\Enemy_DX_got_away	
 	2129261367	Enemy_DX_Patrol			\Nats_Test_Events\Enemy_DX_Patrol	
+	2517641552	Gun_Fire			\SoundDesignWorkUnit\Attacks\Gun_Fire	
 	2668646846	Boy_before_gun			\Nats_Test_Events\Boy_before_gun	
 	3554434311	Ammo			\Nats_Test_Events\Ammo	
 	3597426675	Boy_with_gun			\Nats_Test_Events\Boy_with_gun	
@@ -35,6 +36,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	11469363	Boy_DX_G_1	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\A9\{A95A371E-757C-0475-D7A9-F18B2239283D}.wem		\Actor-Mixer Hierarchy\SoundDesign\Dialogue\Boy_DX\G\Boy_DX_G_1		460896
 	57761532	shelf_bump_7	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\47\{47ECC673-C971-67F7-9297-527574B603D2}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_7		464068
 	61072273	shelf_bump_5	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\15\{15749A6F-8CD9-BFB3-B828-B6DEF1A05708}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_5		678524
+	73815501	fire_gun_2	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\B8\{B89DF43F-6405-EC7F-5872-84FB89E5DF88}.wem		\Actor-Mixer Hierarchy\SoundDesign\Gun_FX\fire_gun_2		86976
 	78169845	Enemy_DX_I_3	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\07\{0775B7BD-F87A-C62E-24C3-B134DEC2E555}.wem		\Actor-Mixer Hierarchy\SoundDesign\Dialogue\Enemy\I\I\Enemy_DX_I_3		291936
 	113148025	shelf_bump_4	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\11\{110DE8E0-B383-FBB5-7100-5B614D04C806}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_4		304516
 	132643135	Boy_DX_H_-AhFuck_3	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\88\{88E66197-8326-9E1D-779B-958F843B73AB}.wem		\Actor-Mixer Hierarchy\SoundDesign\Dialogue\Boy_DX\H\Boy_DX_H_-AhFuck_3		272736
@@ -63,9 +65,11 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	898848541	Enemy_DX_F_2	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\7C\{7C9697FE-7247-AA8E-D74C-FA3C552C428B}.wem		\Actor-Mixer Hierarchy\SoundDesign\Dialogue\Enemy\F\F\Enemy_DX_F_2		272736
 	906277889	Enemy_DX_1_3	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\CF\{CF8FA99A-5C3A-3A41-66D1-8B837BBB3B99}.wem		\Actor-Mixer Hierarchy\SoundDesign\Dialogue\Enemy\A\A\Enemy_DX_1_3		633696
 	922085900	shelf_bump_1	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\01\{0116CE81-84E7-C621-C722-CBF010B64FFE}.wem		\Actor-Mixer Hierarchy\SoundDesign\Miscellaneous\Bump_Impacts\shelf_bump_1		569104
+	944928024	reload_gun	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\0C\{0C6CD8B7-E3E6-A8A2-E95D-CEAE544436D2}.wem		\Actor-Mixer Hierarchy\SoundDesign\Gun_FX\reload_gun		604288
 	960457111	UI	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\BA\{BAC30515-F6D2-7472-65EC-71C43BC661AB}.wem		\Actor-Mixer Hierarchy\SoundDesign\UI\UI		53856
 	983664643	MenuTrack_V3	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\60\{60EBD252-D613-936D-25F3-2588A7CFFBBC}.wem		\Interactive Music Hierarchy\Default Work Unit\MenuMusic\MenuMusic\MenuTrack_V3\MenuTrack_V3		18432160
 	988308806	Boy_DX_H_-AhFuck_1	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\01\{017B6045-290F-5CD9-BB64-02ECC981698A}.wem		\Actor-Mixer Hierarchy\SoundDesign\Dialogue\Boy_DX\H\Boy_DX_H_-AhFuck_1		234336
 	1009664214	Boy_DX_G_2	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\0B\{0B8448BC-65C1-C41F-2FA5-0BDED5FB818A}.wem		\Actor-Mixer Hierarchy\SoundDesign\Dialogue\Boy_DX\G\Boy_DX_G_2		499296
+	1015466849	fire_gun_1	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\72\{72659092-590B-4A6D-A027-405593A04526}.wem		\Actor-Mixer Hierarchy\SoundDesign\Gun_FX\fire_gun_1		112628
 	1044498631	pickup_ammo	C:\Users\natal\OneDrive\Documents\GitHub\CandyLand\CandyLand_WwiseProject\.cache\8C\{8CABE360-9704-A230-D130-44BA7FAD2C8B}.wem		\Actor-Mixer Hierarchy\SoundDesign\Gun_FX\pickup_ammo		212488
 
