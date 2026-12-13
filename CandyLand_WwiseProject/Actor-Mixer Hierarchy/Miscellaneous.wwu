@@ -4,6 +4,13 @@
 		<WorkUnit Name="Miscellaneous" ID="{C4378F08-6F6A-4E31-921D-5E0AD771979D}" OwnerID="{095CCA6F-E737-46FE-A393-362ED1E26C56}" PersistMode="Nested">
 			<ChildrenList>
 				<RandomSequenceContainer Name="Bump_Impacts" ID="{1A189DF6-081D-4E36-98D1-9D0A3783BBDE}" ShortID="604296639">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>6</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">
 							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
