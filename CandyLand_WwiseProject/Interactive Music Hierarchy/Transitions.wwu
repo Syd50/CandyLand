@@ -8,7 +8,7 @@
 						<Property Name="EndPosition" Type="Real64" Value="8000.00000000001"/>
 						<Property Name="Volume" Type="Real64">
 							<ValueList>
-								<Value>-5</Value>
+								<Value>-8</Value>
 							</ValueList>
 						</Property>
 					</PropertyList>
@@ -158,6 +158,11 @@
 				<MusicSegment Name="CaughtSound" ID="{F85EEC42-2179-4F17-B8C0-A133B4CFB8CC}" ShortID="941961285">
 					<PropertyList>
 						<Property Name="EndPosition" Type="Real64" Value="10000"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-5</Value>
+							</ValueList>
+						</Property>
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="Conversion">

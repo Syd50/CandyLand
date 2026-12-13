@@ -96,7 +96,7 @@
 						<Action Name="" ID="{4E0D1B10-7347-4244-9FC4-CB83CB9D7CA9}" ShortID="275458487">
 							<ReferenceList>
 								<Reference Name="Target">
-									<ObjectRef Name="Boy_DX_F_1" ID="{F33811C4-51A3-4506-839A-F38DC972950D}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
+									<ObjectRef Name="H" ID="{1ACC1F06-2CDD-4529-90E0-0F03DC3CB177}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>
@@ -119,6 +119,72 @@
 							<ReferenceList>
 								<Reference Name="Target">
 									<ObjectRef Name="K" ID="{28FE9D29-B35A-42F4-B4E6-0BE0FAB3E926}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Button" ID="{B39758E8-0463-4B0D-BD32-80EF706E62AF}">
+					<ChildrenList>
+						<Action Name="" ID="{62DF57BE-FDDF-48D5-A65C-DC3DBFED33E0}" ShortID="814474351">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="UI" ID="{4769FB14-F2C2-4877-B57C-9F9B597F2200}" WorkUnitID="{B2459EB3-F158-418D-B9DD-C42E2B7BD13B}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_hit_dx" ID="{16FE74C6-7638-4679-AC46-9F868CDA8A41}">
+					<ChildrenList>
+						<Action Name="" ID="{F47CA5D7-709E-4AAA-8C80-B021789AE252}" ShortID="745866459">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="A" ID="{05035651-E7C1-4398-966B-2AFC7DC7F401}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_DX_Patrol" ID="{E6ACF45C-8697-4D9D-AEA6-C43B58EBFAF9}">
+					<ChildrenList>
+						<Action Name="" ID="{C2858E8E-5E21-4C3F-A9C2-7CE124191F34}" ShortID="464384194">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="F" ID="{66BE889A-61C2-41BD-8BF4-2F24D6CBC3B7}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_DX_Caught" ID="{1AEAEFBC-8E87-4C97-B247-AEA088A11F4F}">
+					<ChildrenList>
+						<Action Name="" ID="{51C700A2-F88B-480F-9B30-7DB55EDBB587}" ShortID="896742543">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="I" ID="{DED20366-971A-493D-91F1-26DF184D2B2D}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Enemy_DX_got_away" ID="{CB00338A-0B7C-44FB-8B4F-50A7DF0379D6}">
+					<ChildrenList>
+						<Action Name="" ID="{D9135B93-7819-49B4-B51C-8C79489C7A7B}" ShortID="715070195">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="L" ID="{D29855EE-7EB8-4A93-9CB2-51E4BA25868C}" WorkUnitID="{C518694B-1BAC-4D7A-9284-6E3242C116DD}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Boy_with_gun" ID="{67529EEC-F0DC-4873-94B0-CACEB1A80B4A}">
+					<ChildrenList>
+						<Action Name="" ID="{D9B17D99-9807-4A19-B4A0-C89BECC5C0D0}" ShortID="464051604">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="G" ID="{40081B92-5E37-4755-ADB0-8C19FEF1AB80}" WorkUnitID="{F6F89466-F281-4FD0-B410-3F6D4FE220F6}"/>
 								</Reference>
 							</ReferenceList>
 						</Action>

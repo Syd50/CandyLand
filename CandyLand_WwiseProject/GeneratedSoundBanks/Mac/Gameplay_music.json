@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{34E1499F-DBAD-4BD4-B547-CCA762DEEC82}",
     "Language": "SFX",
-    "Hash": "{136B82D7-F4F5-C4F9-654C-01FA8E015CF4}",
+    "Hash": "{5BF261ED-1327-BEA5-A063-2B1E0B2936A2}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Gameplay_music",
     "ShortName": "Gameplay_music",
     "Path": "Gameplay_music.bnk",
@@ -40,14 +40,6 @@
       "CachePath": "8E/{8E01A00C-2568-8530-DD51-A0B4896368CE}.wem"
      },
      {
-      "Id": "469994275",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Guts Intro v01.wav",
-      "CachePath": "AB/{AB9550FE-76DB-D71B-C17F-FA7D7DC98A4A}.wem"
-     },
-     {
       "Id": "507583009",
       "Language": "SFX",
       "Streaming": "false",
@@ -65,91 +57,6 @@
      }
     ],
     "Events": [
-     {
-      "Id": "45212147",
-      "Name": "CutsceneDancing",
-      "ObjectPath": "\\Events\\Default Work Unit\\CutsceneDancing",
-      "GUID": "{5347D6D7-E6EA-49AC-BAF2-33F3B67D4491}",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
-      "ActionSetState": [
-       {
-        "GroupId": "3656907969",
-        "Id": "45212147",
-        "Name": "CutsceneDancing",
-        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneDancing",
-        "GUID": "{D6879CBB-301E-4FEC-ACBE-1737D0FE0BD2}"
-       }
-      ]
-     },
-     {
-      "Id": "1223416582",
-      "Name": "CutsceneKilled",
-      "ObjectPath": "\\Events\\Default Work Unit\\CutsceneKilled",
-      "GUID": "{293E3F7E-F677-4680-A0F2-E6C758C64945}",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
-      "ActionSetState": [
-       {
-        "GroupId": "3656907969",
-        "Id": "1223416582",
-        "Name": "CutsceneKilled",
-        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneKilled",
-        "GUID": "{035A9711-7B98-43F2-8CA0-9A59F51A746E}"
-       }
-      ]
-     },
-     {
-      "Id": "904410173",
-      "Name": "CutsceneVictory",
-      "ObjectPath": "\\Events\\Default Work Unit\\CutsceneVictory",
-      "GUID": "{847D3342-E61A-455C-BD2E-9D7143AD5FE1}",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0",
-      "ActionSetState": [
-       {
-        "GroupId": "3656907969",
-        "Id": "904410173",
-        "Name": "CutsceneVictory",
-        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\CutsceneVictory",
-        "GUID": "{F5ACDEBA-F2FE-4BF9-9751-831C4DC7A28F}"
-       }
-      ]
-     },
-     {
-      "Id": "1125500713",
-      "Name": "Intro",
-      "ObjectPath": "\\Events\\Default Work Unit\\Intro",
-      "GUID": "{2F8A447D-A144-43EA-BAF6-B30688B2271F}",
-      "DurationType": "Infinite",
-      "SwitchContainers": [
-       {
-        "SwitchValue": {
-         "GroupType": "State",
-         "GroupId": "3656907969",
-         "Id": "1125500713",
-         "GUID": "{B34A514D-87F5-481F-9908-3F72CA63B416}"
-        },
-        "MediaRefs": [
-         {
-          "Id": "469994275"
-         }
-        ]
-       }
-      ],
-      "ActionSetState": [
-       {
-        "GroupId": "3656907969",
-        "Id": "1125500713",
-        "Name": "Intro",
-        "ObjectPath": "\\States\\Default Work Unit\\InGameState\\Intro",
-        "GUID": "{B34A514D-87F5-481F-9908-3F72CA63B416}"
-       }
-      ]
-     },
      {
       "Id": "1731745708",
       "Name": "MainGame",
@@ -350,6 +257,6 @@
     ]
    }
   ],
-  "FileHash": "{6BE50162-9975-7251-C28A-5B5CD55F77A1}"
+  "FileHash": "{C1EB979C-97F3-8AC6-8B70-12DF0B092C7C}"
  }
 }
