@@ -17,7 +17,11 @@
 				</SoundBank>
 				<SoundBank Name="Gameplay_music" ID="{34E1499F-DBAD-4BD4-B547-CCA762DEEC82}">
 					<ObjectInclusionList>
+						<ObjectRef Name="Intro" ID="{2F8A447D-A144-43EA-BAF6-B30688B2271F}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="CutsceneVictory" ID="{847D3342-E61A-455C-BD2E-9D7143AD5FE1}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="CutsceneKilled" ID="{293E3F7E-F677-4680-A0F2-E6C758C64945}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="MainGameCaught" ID="{6EB501CF-F8BB-497A-B815-0CA7AC80C88F}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="CutsceneDancing" ID="{5347D6D7-E6EA-49AC-BAF2-33F3B67D4491}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="MainGameNeutral" ID="{F234E2D7-0CCE-49B0-90FF-7A10E509F91B}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="MainGame" ID="{BFF17158-077D-4EFF-9D2C-1EE6B462ECA5}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
 						<ObjectRef Name="MainGameSpotted" ID="{E285706B-4899-4F56-AD5E-C8B4CD19C064}" WorkUnitID="{45861624-E44A-4A07-9682-20B4B48F8B88}" Origin="Manual" Filter="7"/>
