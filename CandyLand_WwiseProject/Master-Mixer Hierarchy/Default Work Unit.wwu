@@ -9,6 +9,11 @@
 							<ObjectRef Name="System" ID="{4DC02755-E077-4458-A26D-535D26D43AD6}" WorkUnitID="{BE8A15DC-ACFE-4FF9-A962-8E19D6474F6B}"/>
 						</Reference>
 					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="SFX Audio Bus" ID="{FA008024-774B-4A03-A00E-7A9E5543FF5B}"/>
+						<Bus Name="Music Audio Bus" ID="{225BB025-F5E8-4276-96B2-FDDA581FF5EF}"/>
+						<Bus Name="Dialogue Audio Bus" ID="{62576A28-0686-4551-AAC5-35DBC668657F}"/>
+					</ChildrenList>
 				</Bus>
 			</ChildrenList>
 		</WorkUnit>
