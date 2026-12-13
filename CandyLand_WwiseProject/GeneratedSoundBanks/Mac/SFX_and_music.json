@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{F0CAD6F0-CFF5-438E-8120-7C201BEEA23B}",
     "Language": "SFX",
-    "Hash": "{F67A69F8-DD19-BA28-B294-B97D0421939C}",
+    "Hash": "{80A452D4-A270-80B8-B664-B10FCD0BBB1C}",
     "ObjectPath": "\\SoundBanks\\Natalia\\SFX_and_music",
     "ShortName": "SFX_and_music",
     "Path": "SFX_and_music.bnk",
@@ -707,6 +707,6 @@
     ]
    }
   ],
-  "FileHash": "{5ECB2DC2-811A-D1C2-C41E-5E70ADE7E9A5}"
+  "FileHash": "{6E1B8139-E1D1-0E8D-76BB-4C227E937821}"
  }
 }
