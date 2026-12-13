@@ -54,6 +54,72 @@
 						<ActiveSource Name="pickup_ammo" ID="{DB39B3AF-6CA2-487E-A41B-E69445CDD5D6}" Platform="Linked"/>
 					</ActiveSourceList>
 				</Sound>
+				<Sound Name="fire_gun_1" ID="{1FB1EF2A-C1C6-40AD-AB87-211ECABBC047}" ShortID="3925114">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="fire_gun_1" ID="{22DA784D-9D10-4C32-91E1-F9EF31A253CE}">
+							<Language>SFX</Language>
+							<AudioFile>fire_gun_1.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="1015466849"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="fire_gun_1" ID="{22DA784D-9D10-4C32-91E1-F9EF31A253CE}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="fire_gun_2" ID="{D424C2B1-CFD5-4687-A10D-C51C7102F356}" ShortID="279346452">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="fire_gun_2" ID="{A8F06D76-59E8-460F-A680-74F5D0D12DA6}">
+							<Language>SFX</Language>
+							<AudioFile>fire_gun_2.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="73815501"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="fire_gun_2" ID="{A8F06D76-59E8-460F-A680-74F5D0D12DA6}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="reload_gun" ID="{D9703F97-3FBD-47EC-ADBB-5AB74CEA42B5}" ShortID="413175346">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{E8EA884F-688A-47C9-BB99-2871BA4F3E1A}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{C24026CE-77DA-4C2F-B7AD-A89596B6C73B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<AudioFileSource Name="reload_gun" ID="{DE4D522D-FC8D-4BB0-B9A7-98F01862F063}">
+							<Language>SFX</Language>
+							<AudioFile>reload_gun.wav</AudioFile>
+							<MediaIDList>
+								<MediaID ID="944928024"/>
+							</MediaIDList>
+						</AudioFileSource>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="reload_gun" ID="{DE4D522D-FC8D-4BB0-B9A7-98F01862F063}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
 			</ChildrenList>
 		</WorkUnit>
 	</AudioObjects>

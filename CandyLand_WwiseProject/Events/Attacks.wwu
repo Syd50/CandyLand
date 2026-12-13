@@ -14,7 +14,30 @@
 						</Action>
 					</ChildrenList>
 				</Event>
-				<Event Name="Fire_Gun" ID="{43873887-9B06-4AB3-93BB-1879054E70FF}"/>
+				<Event Name="Gun_Fire" ID="{F6ABF344-7C5C-4A67-80F9-5FA1696C0F0B}">
+					<ChildrenList>
+						<Action Name="" ID="{7D0053F6-876B-471D-BCDB-EBC3F232CB85}" ShortID="617143312">
+							<PropertyList>
+								<Property Name="Probability" Type="Real64" Value="50"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="fire_gun_1" ID="{1FB1EF2A-C1C6-40AD-AB87-211ECABBC047}" WorkUnitID="{195AF2D6-58E0-4232-9123-F98472C688B7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{15E33FD7-761E-4C69-BCDD-ED7EC4C1C31C}" ShortID="673280181">
+							<PropertyList>
+								<Property Name="Probability" Type="Real64" Value="50"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="fire_gun_2" ID="{D424C2B1-CFD5-4687-A10D-C51C7102F356}" WorkUnitID="{195AF2D6-58E0-4232-9123-F98472C688B7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
