@@ -14,6 +14,17 @@
 						</Action>
 					</ChildrenList>
 				</Event>
+				<Event Name="Reload_Gun" ID="{9AE26488-B9BC-441C-BF4D-EDF4E95A6209}">
+					<ChildrenList>
+						<Action Name="" ID="{682A17D5-E3D2-4C91-893A-BF1B474F09EB}" ShortID="7023007">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="reload_gun" ID="{D9703F97-3FBD-47EC-ADBB-5AB74CEA42B5}" WorkUnitID="{195AF2D6-58E0-4232-9123-F98472C688B7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
 			</ChildrenList>
 		</WorkUnit>
 	</Events>
